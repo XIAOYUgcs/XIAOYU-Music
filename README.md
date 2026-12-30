@@ -1,2 +1,107 @@
-# XIAOYU-Music
-XIAOYU Music 桌面音乐播放器（个性化改造版，基于 LX Music 二次开发）
+# XIAOYU Music
+
+> 一款由 **XIAOYUgcs** 基于开源项目 [LX Music](https://github.com/lyswhut/lx-music-desktop)（Apache-2.0）v2.12.7 二次开发的桌面音乐播放器。
+>
+> 本仓库用于发布 **XIAOYU Music** 的安装包、升级包、自动更新文件与使用说明。本项目为个人改版，不代表 LX Music 官方，也未获得原作者的背书。
+
+## 下载与安装
+
+最新版本请到 [GitHub Releases](https://github.com/XIAOYUgcs/XIAOYU-Music/releases) 下载：
+
+| 文件 | 用途 |
+| --- | --- |
+| `XIAOYU-Music-v2.12.8-x64-Setup.exe` | 首次安装（推荐）。按向导安装，默认只为你当前用户安装 |
+| `XIAOYU-Music-v2.12.8-x64-Upgrade.exe` | 手动覆盖升级包：安装过一次后，以后双击即可覆盖程序文件并重启 |
+| `XIAOYU-Music-v2.12.8-win-x64-portable.zip` | 免安装便携版（解压运行；便携版不参与自动更新，也不参与升级包） |
+
+- 安装包没有数字签名，Windows SmartScreen 可能提示“未知发布者”，请核对 Release 页面或交付目录中的 SHA-256。
+- 首次启动会出现许可协议与欢迎提示，勾选接受即可。
+- 新版安装包使用独立的安装标识，不会覆盖官方 LX Music；可以与官方版共存，但建议不要同时运行两个版本写同一份数据。
+- 用户数据保存在 `%APPDATA%\XIAOYU-Music`。**首次启动会自动从旧目录 `%APPDATA%\lx-music-desktop\LxDatas` 复制一份旧数据**（如果新目录尚不存在），原数据保留不变。便携模式（程序目录存在 `portable` 文件夹）继续使用便携目录的数据。
+
+## 自动更新提醒（2.12.8 起）
+
+从 XIAOYU Music 2.12.8 开始，安装在电脑上的版本会通过 `electron-updater` 的 GitHub Releases 渠道检查新版本：
+
+1. 每次在 GitHub 发布一个正式 Release，并上传 `latest.yml`、`最新版 Setup.exe`、对应的 `.blockmap` 和 `version.json`。
+2. 客户端启动时（以及设置里的“软件更新 → 检查更新”）会读取最新的 `latest.yml`；发现新版本后会弹出更新窗口，显示版本说明，可点击“下载更新”，下载完成后“立即重启更新”。
+3. 旧的 `LX Music DIY 2.12.7` 或官方版没有指向本仓库的更新配置，**需要手动安装一次 XIAOYU Music 2.12.8 安装包**；之后的新版本即可收到更新提醒。
+4. 如果选择“忽略更新该版本”，可在设置里的版本更新窗口重新检查。
+
+> 注意：请以正式版（非 Draft、非 Pre-release）发布，`latest.yml` 与安装包的版本号、文件名必须与 `version.json` 对应。详细发布步骤见下文。
+
+## 界面与功能亮点
+
+- 极光玻璃（Aurora Glass）浅色界面：珊瑚橙与冰蓝渐变、玻璃卡片与黑胶唱片动效。
+- 发现音乐首页：当前歌曲主视觉卡片、“接下来播放”队列、每日推荐与最近常听。
+- “正在播放”独立页面（侧栏入口，取代原“试听列表”）：
+  - 小窗口紧凑布局，一屏约 5 行队列；
+  - 全屏/宽屏自动切换左右双栏（左侧音乐与歌词、右侧独立队列，含歌手/专辑列）；
+  - 队列行可一键立即播放或垃圾桶移出；当前播放行与侧栏高亮实时按 DOM 测量对齐，全屏/缩放均不错位；
+  - 歌词预览按 LRC 时间戳跟随播放，当前句高亮。
+- 播放详情页：封面取色柔焦背景、封面下方标题/歌手/专辑、放大并高亮当前歌词、制作信息自动弱化、左上角圆形返回按钮。
+- 底部播放器：悬浮玻璃播放条、可点击/拖动的波形进度条、宽屏自适应；右下角“播放列表”按钮弹出 420×480 队列浮层（支持立即播放、移出、查看完整列表、Esc/点外关闭），不再强制跳转页面。
+- 下载格式：右键歌曲 → 下载，可选择 **MP3（最佳音质）**（自动选取源站可用的 320K → 192K → 128K MP3，不转码）或其它可用格式；批量下载同样支持。下载列表品质列直接显示 `MP3 · 320K`、`FLAC` 等最终格式。
+- 设置页、搜索页、歌单页、排行榜的间距、对比度与浮层已统一优化；应用图标、Logo、关于页、协议、托盘与窗口标题均替换为 XIAOYU Music。
+
+## 更新发布流程（维护者）
+
+1. 修改 `package.json` 和 `package-lock.json` 的版本号（例如 `2.12.9`），更新 `publish/version.json` 的 `version`、`desc` 与 `history`。
+2. 在 Windows PowerShell 中构建（路径按实际环境调整）：
+
+```powershell
+$root = 'D:\deepseek测试\lx-music-desktop'
+Set-Location $root
+& 'F:\nodejs\npm.cmd' run lint
+& 'F:\nodejs\node.exe' 'node_modules\typescript\bin\tsc' --noEmit -p src/renderer/tsconfig.json --skipLibCheck
+& 'F:\nodejs\npm.cmd' run build:theme
+& 'F:\nodejs\npm.cmd' run build:renderer
+& 'F:\nodejs\npm.cmd' run build:main
+& 'F:\nodejs\node.exe' build-config/pack.js
+```
+
+3. 打包（本机使用 ASCII 临时目录，避免 NSIS 中文路径问题；`electronDist` 指向已安装的 Electron）：
+
+```powershell
+$env:ELECTRON_DIST = "$root\node_modules\electron\dist"
+$env:ELECTRON_MIRROR = 'https://npmmirror.com/mirrors/electron/'
+$env:ELECTRON_BUILDER_BINARIES_MIRROR = 'https://npmmirror.com/mirrors/electron-builder-binaries/'
+$env:TEMP = "$root\.nsis-tmp"; $env:TMP = "$root\.nsis-tmp"
+New-Item -ItemType Directory -Force $env:TEMP | Out-Null
+& 'F:\nodejs\node.exe' build-config/build-pack.js target=dir
+& 'F:\nodejs\node.exe' build-config/build-pack.js target=win arch=x64 type=setup
+& 'F:\nodejs\node.exe' build-config/build-upgrade.js
+```
+
+4. 把发布文件集中到 `release\`：
+
+```powershell
+& 'F:\nodejs\node.exe' build-config/build-release.js
+```
+
+5. 在 GitHub 的 `XIAOYUgcs/XIAOYU-Music` → Releases → Draft a new release：
+   - Tag 填 `v2.12.9`（Create new tag on publish），标题 `XIAOYU Music v2.12.9`；
+   - 上传 `release\` 下的 `XIAOYU-Music-v2.12.9-x64-Setup.exe`、`.exe.blockmap`、`latest.yml`、`version.json`（可再附上 `Upgrade.exe` 供手动升级）；
+   - 发布 Release（不要勾选 Draft / Pre-release）。客户端下一次检查即可收到更新。
+
+> 不要使用 `/latest/download` 之前的历史旧名称；更新信息固定读取 `https://github.com/XIAOYUgcs/XIAOYU-Music/releases/latest/download/version.json`，元数据固定读取 `latest.yml`（由 electron-builder 生成在 `build\latest.yml`）。
+
+## 从源码构建 / 开发
+
+环境：Windows 10/11 x64、Node.js、npm、Git；依赖已安装在本地环境。基础脚本与上游 LX Music 相同：
+
+```powershell
+npm install
+npm run dev
+npm run lint
+npm run build:renderer
+npm run build:main
+```
+
+主要改造文件：`build-config/build-pack.js`（品牌、appId、GitHub publish、NSIS 身份）、`build-config/upgrade.nsi` 与 `build-upgrade.js`（独立升级包）、`src/main/app.ts`（新用户数据目录与旧数据迁移）、`src/renderer/utils/update.js`（更新信息地址）、`src/renderer/components/layout/*`（界面与关于/协议/更新弹窗）等。
+
+## 许可与致谢
+
+- 本项目基于 **LX Music 桌面版**（[lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop)）修改，遵循 **Apache License 2.0**。原项目的版权、许可证与声明保留在 `LICENSE` 与 `THIRD-PARTY-NOTICES.md` 中。
+- 界面设计参考了 nano-banana 生成的视觉样图，以及 MIT 许可的 [xiaxia-motion-library](https://github.com/xiaxia-motion/xiaxia-motion-library) 中的部分动效思路（仅借鉴设计，未嵌入其源码）。
+- 本仓库的改版代码、界面与发布由 XIAOYUgcs 维护；如喜欢，欢迎在 GitHub 给一个 Star。
