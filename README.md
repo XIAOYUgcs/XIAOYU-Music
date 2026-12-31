@@ -10,28 +10,31 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| `XIAOYU-Music-v2.13.0-x64-Setup.exe` | 首次安装（推荐）。按向导安装，默认只为你当前用户安装 |
-| `XIAOYU-Music-v2.13.0-x64-Upgrade.exe` | 手动覆盖升级包：安装过一次后，以后双击即可覆盖程序文件并重启 |
-| `XIAOYU-Music-v2.13.0-win-x64-portable.zip` | 免安装便携版（解压运行；便携版不参与自动更新，也不参与升级包） |
+| `XIAOYU-Music-v2.13.1-x64-Setup.exe` | 首次安装（推荐）。按向导安装，默认只为你当前用户安装 |
+| `XIAOYU-Music-v2.13.1-x64-Upgrade.exe` | 手动覆盖升级包：安装过一次后，以后双击即可覆盖程序文件并重启 |
+| `XIAOYU-Music-v2.13.1-win-x64-portable.zip` | 免安装便携版（解压运行；便携版不参与自动更新，也不参与升级包） |
 
 - 安装包没有数字签名，Windows SmartScreen 可能提示“未知发布者”，请核对 Release 页面或交付目录中的 SHA-256。
 - 首次启动会出现许可协议与欢迎提示，勾选接受即可。
 - 新版安装包使用独立的安装标识，不会覆盖官方 LX Music；可以与官方版共存，但建议不要同时运行两个版本写同一份数据。
 - 用户数据保存在 `%APPDATA%\XIAOYU-Music`。**首次启动会自动从旧目录 `%APPDATA%\lx-music-desktop\LxDatas` 复制一份旧数据**（如果新目录尚不存在），原数据保留不变。便携模式（程序目录存在 `portable` 文件夹）继续使用便携目录的数据。
 
-## 自动更新提醒（2.12.8 起）
+## 自动更新提醒（2.12.8 起，2.13.1 国内源优先）
 
-从 XIAOYU Music 2.12.8 开始，安装在电脑上的版本会通过 `electron-updater` 的 GitHub Releases 渠道检查新版本：
+从 XIAOYU Music 2.12.8 开始，安装在电脑上的版本会通过 `electron-updater` 自动检查新版本；从 **2.13.1** 起升级为双源：
 
-1. 每次在 GitHub 发布一个正式 Release，并上传 `latest.yml`、`最新版 Setup.exe`、对应的 `.blockmap` 和 `version.json`。
-2. 客户端启动时（以及设置里的“软件更新 → 检查更新”）会读取最新的 `latest.yml`；发现新版本后会弹出更新窗口，显示版本说明，可点击“下载更新”，下载完成后“立即重启更新”。
-3. 旧的 `LX Music DIY 2.12.7` 或官方版没有指向本仓库的更新配置，**需要手动安装一次 XIAOYU Music 2.12.8 安装包**；之后的新版本即可收到更新提醒。
-4. 如果选择“忽略更新该版本”，可在设置里的版本更新窗口重新检查。
+1. **腾讯云 COS 国内源优先**：`https://xiaoyu-music-updates-1590810241.cos.ap-chongqing.myqcloud.com/updates/`（重庆地域、公有读私有写，只存放公开的更新文件）。客户端先读取这里的 `latest.yml` 和 `version.json`；检查失败、没有可用更新或下载失败时，自动回退到 **GitHub Releases** 再检查/下载一次。
+2. 每次发布正式 Release 时，需要把同一组文件发布到 GitHub Releases，并同步上传到 COS 的 `updates/` 目录：`latest.yml`、最新版 `Setup.exe`、对应的 `.exe.blockmap`、`version.json`（以及可选的 `Upgrade.exe`、`SHA256SUMS.txt`）。
+3. 客户端启动时（以及设置里的“软件更新 → 检查更新”）会先读取 COS 的 `latest.yml`；发现新版本后会弹出更新窗口，显示版本说明，可点击“下载更新”，下载完成后“立即重启更新”。如果国内源不可用，会自动改用 GitHub Releases，用户无需手动切换。
+4. 旧的 `LX Music DIY 2.12.7` 或官方版没有指向本仓库的更新配置，**需要手动安装一次 XIAOYU Music 2.12.8 安装包**；之后的新版本即可收到更新提醒。
+5. 如果选择“忽略更新该版本”，可在设置里的版本更新窗口重新检查。
 
 > 注意：请以正式版（非 Draft、非 Pre-release）发布，`latest.yml` 与安装包的版本号、文件名必须与 `version.json` 对应。详细发布步骤见下文。
 
 ## 界面与功能亮点
 
+- **自动更新双源（2.13.1）**：默认优先腾讯云 COS 国内更新源，检查或下载失败时自动回退到 GitHub Releases；更新说明同样国内源优先。国内访问更新更快、更稳定，无需手动切换更新渠道。
+- **排行榜音源下拉修复（2.13.1）**：修复排行榜右上角“音源选择”下拉在部分窗口尺寸下被歌曲列表遮挡、显示不全的问题。
 - **搜索自动去重（2.13.0）**：聚合搜索时同名、同歌手、同版本的歌曲只展示一条；优先保留当前可播放音源，再按 `flac24bit > flac > wav > ape > 320k > 192k > 128k` 选择最高音质。列表顶部显示本次合并数量，可一键切换“查看全部原始结果”；单源搜索只按同源 ID 精确去重。
 - **多源自动回退（2.13.0）**：点击播放或下载时，若首选音源不可用会自动尝试同首歌曲的其他可用音源；右键歌曲可手动“切换播放源”，查看全部候选来源。
 - **更安心的队列与歌单（2.13.0）**：播放队列与歌单中删除歌曲后 5 秒内可撤销；异常退出后恢复上次播放队列；支持歌单归属查询、歌单体检查（本地文件缺失、在线音源失效检测与自动替换/移除）、本地文件夹“刷新新增歌曲”和“重定位本地文件夹”。
@@ -83,12 +86,12 @@ New-Item -ItemType Directory -Force $env:TEMP | Out-Null
 & 'F:\nodejs\node.exe' build-config/build-release.js
 ```
 
-5. 在 GitHub 的 `XIAOYUgcs/XIAOYU-Music` → Releases → Draft a new release：
-   - Tag 填 `v2.12.9`（Create new tag on publish），标题 `XIAOYU Music v2.12.9`；
-   - 上传 `release\` 下的 `XIAOYU-Music-v2.12.9-x64-Setup.exe`、`.exe.blockmap`、`latest.yml`、`version.json`（可再附上 `Upgrade.exe` 供手动升级）；
-   - 发布 Release（不要勾选 Draft / Pre-release）。客户端下一次检查即可收到更新。
+5. 发布更新（国内源 + GitHub 双源）：
+   - 将 `release\` 下的 6 个文件（`Setup.exe`、`.blockmap`、`latest.yml`、`version.json`、`Upgrade.exe`、`SHA256SUMS.txt`）上传到 COS 桶 `xiaoyu-music-updates-1590810241`（重庆）的 `updates/` 目录；
+   - 在 GitHub 的 `XIAOYUgcs/XIAOYU-Music` → Releases → Draft a new release：Tag 填 `vX.Y.Z`（Create new tag on publish），标题 `XIAOYU Music vX.Y.Z`，上传同一组 6 个文件，发布 Release（不要勾选 Draft / Pre-release）；
+   - 同时更新仓库根目录的 `README.md` 与 `version.json`。客户端下一次检查即可通过 COS 收到更新；COS 不可用时会自动回退到 GitHub Releases。
 
-> 不要使用 `/latest/download` 之前的历史旧名称；更新信息固定读取 `https://github.com/XIAOYUgcs/XIAOYU-Music/releases/latest/download/version.json`，元数据固定读取 `latest.yml`（由 electron-builder 生成在 `build\latest.yml`）。
+> 发布辅助脚本与 COS 密钥请只保存在本地（不要上传仓库或交付目录）。自动更新元数据固定读取 `https://xiaoyu-music-updates-1590810241.cos.ap-chongqing.myqcloud.com/updates/latest.yml`（失败回退 GitHub Releases 的 `latest.yml`）；版本说明读取 COS 的 `updates/version.json`，失败再回退 GitHub Releases / 仓库根目录。
 
 ## 从源码构建 / 开发
 
