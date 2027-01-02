@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": 13,
-  "indexRevision": 13,
+  "catalogRevision": 14,
+  "indexRevision": 14,
   "expiresAt": "2027-02-16T23:59:59.000Z",
-  "catalogVersion": "2027.01.02-13",
-  "updatedAt": "2027-01-02T14:19:04.211Z",
+  "catalogVersion": "2027.01.02-14",
+  "updatedAt": "2027-01-02T14:30:52.254Z",
   "sources": [
     {
       "id": "pdone-allinone",
@@ -714,6 +714,25 @@
       "updatedAt": "2027-01-02"
     },
     {
+      "id": "src-5454b6f0087c",
+      "name": "仓库音源整合",
+      "author": "pdone",
+      "description": "把本仓库可用的多个音源合成一个，装一个就行，不用再装一堆音源逐个试。",
+      "version": "v1.0.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/BeYourDreams/lx-music-source/main/allinone/latest.js",
+      "sha256": "6a967cc7cdccf99c3b9f398a9926ac8fe0a484664c2cbca45918a550a3aa56cc",
+      "homepage": "https://github.com/pdone/lx-music-source",
+      "trust": "checksum",
+      "tags": [
+        "聚合"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
       "id": "src-208988cb6e32",
       "name": "多源聚合音源",
       "author": "liuyunss",
@@ -749,6 +768,26 @@
       "homepage": "https://github.com/zzy6-a/lx-source",
       "trust": "checksum",
       "tags": [
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-a361b06e261d",
+      "name": "杰翔聚合音源",
+      "author": "BeYourDreams",
+      "description": "全平台支持flac，wy，qq，kg支持母带；kw 仅保留官方后端，且最高 320k mp3（官方无损档文件坏帧）；kg 无损档同样锁 320k mp3；2.4.4 起 kw/wy 直链自动走 https 并带后端熔断，弱网更稳",
+      "version": "2.4.8",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/BeYourDreams/lx-music-source/main/jiexiang/latest.js",
+      "sha256": "088bb5d6daf0b416c01e90fe6ba011936f141ee90f11fe7aed0fd3c5b00ef563",
+      "homepage": "https://github.com/baiji6/molanyinyueyuan",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
         "多平台"
       ],
       "updatedAt": "2027-01-02"
@@ -1218,5 +1257,5 @@
       "updatedAt": "2027-01-02"
     }
   ],
-  "signature": "MgFmQGFC9oDXbI18HzKVsMdJUAmWMbrHkXpTM+vlQpahFUiK9gkzccW3EsWuAeSfidDdtM3NdiOFWnBloeWnCA=="
+  "signature": "drAmNSyqZUDIbEvfHLrJqAuI9Lsm+6wh4xSCjunG4YKvvwofmIDMuBNaDHIMQ4yK26iifFxjogzeGQxawFYhAg=="
 }
