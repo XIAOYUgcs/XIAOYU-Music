@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": 15,
-  "indexRevision": 15,
+  "catalogRevision": 16,
+  "indexRevision": 16,
   "expiresAt": "2027-02-16T23:59:59.000Z",
-  "catalogVersion": "2027.01.02-15",
-  "updatedAt": "2027-01-02T15:52:52.791Z",
+  "catalogVersion": "2027.01.02-16",
+  "updatedAt": "2027-01-02T20:46:15.533Z",
   "sources": [
     {
       "id": "pdone-allinone",
@@ -292,26 +292,6 @@
       "updatedAt": "2027-01-02"
     },
     {
-      "id": "src-0d7f04978a7a",
-      "name": "HYWmusic_公益版",
-      "author": "Ryn",
-      "description": "qq群：1094095648；965503129",
-      "version": "v1.3.2",
-      "revision": 1,
-      "platforms": [
-        "lx-music"
-      ],
-      "scriptUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_03_190d29b415.js",
-      "sha256": "aed5c0cf66239f76781a68c03958bb940ba0c73b896f52c1a1b80b5c27b3a8ba",
-      "homepage": "https://github.com/Macrohard0001/HYWmusic_source",
-      "trust": "checksum",
-      "tags": [
-        "备用",
-        "精选"
-      ],
-      "updatedAt": "2027-01-02"
-    },
-    {
       "id": "src-da8d4e9ee613",
       "name": "三音源融合",
       "author": "三源融合",
@@ -321,51 +301,9 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_04_80d7bb737c.js",
+      "scriptUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_01_80d7bb737c.js",
       "sha256": "2e519b936eb7c89902af88502a584018d682140b8529c0b7b90479e126f1c5be",
       "homepage": "https://github.com/",
-      "trust": "checksum",
-      "tags": [
-        "聚合",
-        "多平台",
-        "精选"
-      ],
-      "updatedAt": "2027-01-02"
-    },
-    {
-      "id": "src-5ee047b4da5d",
-      "name": "墨澜聚合音源",
-      "author": "白姬9527",
-      "description": "全平台支持flac，qq/wy/kw/kg/mg支持母带，新增汽水音乐、波点音乐",
-      "version": "2.5.2",
-      "revision": 2,
-      "platforms": [
-        "lx-music"
-      ],
-      "scriptUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_05_0692ccd1d2.js",
-      "sha256": "28d9983e10a5793c636464333c4648b0306ffa56da4ec8820f49121026099c62",
-      "homepage": "https://github.com/baiji6/molanyinyueyuan",
-      "trust": "checksum",
-      "tags": [
-        "聚合",
-        "多平台",
-        "精选"
-      ],
-      "updatedAt": "2027-01-02"
-    },
-    {
-      "id": "src-b91afb3a5f71",
-      "name": "星尘音乐源",
-      "author": "tzo132",
-      "description": "全平台多源音源 · 星尘自研调度内核，多接口竞速、校验、缓存、打分",
-      "version": "1.1.0",
-      "revision": 1,
-      "platforms": [
-        "lx-music"
-      ],
-      "scriptUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_06_6f254c802c.js",
-      "sha256": "ec53e8e43c8a1c0161b10cfe56746b344559c795c709c58f9a986e4d9c772113",
-      "homepage": "https://github.com/tzo132/zeemusic-sources",
       "trust": "checksum",
       "tags": [
         "聚合",
@@ -384,7 +322,7 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_02_45d10645f1.js",
+      "scriptUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_03_45d10645f1.js",
       "sha256": "42c54cfcee9519e5057bb08b9d56855b977d343f29c6867b1421c516e4922004",
       "homepage": "https://github.com/tzo132/zeemusic-sources",
       "trust": "checksum",
@@ -1235,5 +1173,5 @@
       "updatedAt": "2027-01-02"
     }
   ],
-  "signature": "7zPd0SGOmNp1GyCJ2YLDqoql1GWQH0WI9v9yftWT4cUWLrEQsS/gjvhEJVzcmdgfS4fsKpvLhZRJIDbxA/zBDg=="
+  "signature": "LIqMqAuV3WWGD53fcyGkNEnjsq6NqRXx4OJHmsA6dCTf7+HTt5h8Z97z4HqGaONAH6/M4Pj0CuE3IG0xBTtUDQ=="
 }

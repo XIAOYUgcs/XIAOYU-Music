@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T15:52:52.257Z",
+  "updatedAt": "2027-01-02T20:46:15.146Z",
   "files": {
     "BeYourDreams/lx-music-source:aggregator/latest.js": {
       "blobSha": "f0cb14cc9ac5aa579b3df579792c6e7a37974f99",
@@ -2362,35 +2362,7 @@
       "blobSha": "9533139cd3a2f80b3a6d997982b8b69ad3572613",
       "invalid": true
     },
-    "tzo132/zeemusic-sources:sources/src_01_4b451a5c8d.js": {
-      "blobSha": "023227ca08135bdf553761f4f09ea8caae173188",
-      "invalid": true
-    },
-    "tzo132/zeemusic-sources:sources/src_02_45d10645f1.js": {
-      "blobSha": "67f216aa7585e486dbc499a3c4edd2e135714d4e",
-      "size": 91949,
-      "sha256": "42c54cfcee9519e5057bb08b9d56855b977d343f29c6867b1421c516e4922004",
-      "meta": {
-        "name": "栖弦Dev1.1.2蛊",
-        "version": "橘子·最后更新·2026-11-19",
-        "author": "*/",
-        "description": "全平台多源音源",
-        "homepage": ""
-      }
-    },
-    "tzo132/zeemusic-sources:sources/src_03_190d29b415.js": {
-      "blobSha": "233a89a347ce0289f1e8cc49d8efe0e7956af8c7",
-      "size": 24220,
-      "sha256": "aed5c0cf66239f76781a68c03958bb940ba0c73b896f52c1a1b80b5c27b3a8ba",
-      "meta": {
-        "name": "HYWmusic_公益版",
-        "version": "v1.3.2",
-        "author": "Ryn",
-        "description": "qq群：1094095648；965503129",
-        "homepage": "https://github.com/Macrohard0001/HYWmusic_source"
-      }
-    },
-    "tzo132/zeemusic-sources:sources/src_04_80d7bb737c.js": {
+    "tzo132/zeemusic-sources:sources/src_01_80d7bb737c.js": {
       "blobSha": "698f571b8dc57bd066e8a59c3e02e6041fc1ee84",
       "size": 436315,
       "sha256": "2e519b936eb7c89902af88502a584018d682140b8529c0b7b90479e126f1c5be",
@@ -2402,28 +2374,56 @@
         "homepage": "https://github.com/"
       }
     },
-    "tzo132/zeemusic-sources:sources/src_05_0692ccd1d2.js": {
-      "blobSha": "a7f9f9a7bc4ada7e9de153793d6587664a43a37c",
-      "size": 578575,
-      "sha256": "28d9983e10a5793c636464333c4648b0306ffa56da4ec8820f49121026099c62",
+    "tzo132/zeemusic-sources:sources/src_02_4b451a5c8d.js": {
+      "blobSha": "023227ca08135bdf553761f4f09ea8caae173188",
+      "invalid": true
+    },
+    "tzo132/zeemusic-sources:sources/src_03_45d10645f1.js": {
+      "blobSha": "67f216aa7585e486dbc499a3c4edd2e135714d4e",
+      "size": 91949,
+      "sha256": "42c54cfcee9519e5057bb08b9d56855b977d343f29c6867b1421c516e4922004",
       "meta": {
-        "name": "墨澜聚合音源",
-        "version": "2.5.2",
-        "author": "白姬9527(2449067834)",
-        "description": "全平台支持flac，qq/wy/kw/kg/mg支持母带，新增汽水音乐、波点音乐",
-        "homepage": "https://github.com/baiji6/molanyinyueyuan"
+        "name": "栖弦Dev1.1.2蛊",
+        "version": "橘子·最后更新·2026-11-19",
+        "author": "*/",
+        "description": "全平台多源音源",
+        "homepage": ""
       }
     },
-    "tzo132/zeemusic-sources:sources/src_06_6f254c802c.js": {
-      "blobSha": "33a16a345ce7a8880fc474613c0904b5780bf48e",
-      "size": 76541,
-      "sha256": "ec53e8e43c8a1c0161b10cfe56746b344559c795c709c58f9a986e4d9c772113",
+    "tzo132/zeemusic-sources:sources/src_04_6183b6cac3.js": {
+      "blobSha": "48e45abf80c2a048ede794e9189ddc16e7ad8450",
+      "size": 22634,
+      "sha256": "575c6a9cde2db14a7ebac8e4bf1b1c04516daa598bc7a6c247796e5afe7816f4",
       "meta": {
-        "name": "星尘音乐源",
-        "version": "1.1.0",
-        "author": "",
-        "description": "全平台多源音源 · 星尘自研调度内核，多接口竞速、校验、缓存、打分",
-        "homepage": ""
+        "name": "👖裤佬SVIP音源(二改整合版)",
+        "version": "v3.1.0",
+        "author": "裤佬 | 安妮 | 星海 | 墨澜",
+        "description": "基于安妮独家音源v4 + 星海音乐源v3.2.12 重构，v3.1.0 起按墨澜聚合音源 + 星海音乐源架构重写代码组织",
+        "homepage": "https://Jsnzkpg.github.io"
+      }
+    },
+    "tzo132/zeemusic-sources:sources/src_05_c972da8450.js": {
+      "blobSha": "e42d29f4580d8111f98736f31ef5af83fd8f22cb",
+      "size": 25535,
+      "sha256": "32354bd9c539e15c96cf3c3bbeff862ea446b17097eb40730ed0a14b3f400cee",
+      "meta": {
+        "name": "星海音乐源",
+        "version": "v3.2.23",
+        "author": "万去了了 / 科学大魔王",
+        "description": "GDAPI | 聚合 | ChKSz API | 全平台支持 24bit FLAC；QQ 音源部分时段不可用（会尽量维持）｜建议与反馈：https://yy.kxwa.top/survey.php?k=192ee708d4721bc9077f8f1738296c1b",
+        "homepage": "https://zddyr.top/"
+      }
+    },
+    "tzo132/zeemusic-sources:sources/src_06_89b501e4bd.js": {
+      "blobSha": "f12581f4d2b05b6585480fd3436595836f91040a",
+      "size": 74386,
+      "sha256": "d186346cec8f813dc447bebcc4d5a29a5ad41f62c90102edb196d67cc870eaf2",
+      "meta": {
+        "name": "星澜聚合音源 (StellarWave)",
+        "version": "v4.0.2",
+        "author": "星澜团队",
+        "description": "星澜 v4.0.2 与墨澜 v2.3.6 融合版：落月 QQ 主线路 + 云记（海堂）/HYWmusic/星海/念心等备用后端，支持母带/全景声/汽水音乐",
+        "homepage": "https://github.com/your-repo/StellarWave"
       }
     },
     "wycch12345/lx-source-auto:sources/fish.js": {
