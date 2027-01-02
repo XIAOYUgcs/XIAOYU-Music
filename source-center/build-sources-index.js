@@ -5,6 +5,7 @@ const { spawnSync } = require('node:child_process')
 
 const ROOT = path.resolve(__dirname, '..')
 const OUTPUT = path.join(ROOT, 'sources-index.json')
+const IDENTITIES_FILE = path.join(ROOT, 'source-center', 'source-identities.json')
 const CACHE_FILE = process.env.SOURCE_DISCOVERY_CACHE || path.join(__dirname, 'sources-discovery-cache.json')
 const PUBLIC_KEY_PATH = process.env.SOURCE_CENTER_PUBLIC_KEY_FILE || path.join(ROOT, 'source-center', 'public-key.pem')
 const LEGACY_PUBLIC_KEY_PATH = path.resolve(ROOT, '..', '.source-center-keys', 'public.pem')
@@ -51,7 +52,7 @@ const REPO_SPECS = [
 const CORE_SPECS = [
   {
     id: 'pdone-allinone',
-    match: c => (c.repo === 'pdone/lx-music-source' && c.path === 'allinone/latest.js') || /仓库音源整合/.test(c.meta.name),
+    match: c => c.repo === 'pdone/lx-music-source' && c.path === 'allinone/latest.js',
     display: {
       name: '仓库音源整合',
       author: 'pdone',
@@ -80,7 +81,8 @@ const CORE_SPECS = [
   },
   {
     id: 'pdone-jiexiang',
-    match: c => /杰翔/.test(c.meta.name),
+    match: c => (c.repo === 'xzh767/lxmusic-source-all' && /杰翔/.test(c.path)) ||
+      (c.repo === 'pdone/lx-music-source' && c.path === 'jiexiang/latest.js'),
     display: {
       name: '杰翔聚合音源',
       author: 'pdone',
@@ -102,7 +104,7 @@ const CORE_SPECS = [
   },
   {
     id: 'szyshr-allinone',
-    match: c => (c.repo === 'szyshr199312/lx-source' && c.path === 'allinone/latest.js') || /洋仔聚合/.test(c.meta.name),
+    match: c => c.repo === 'szyshr199312/lx-source' && c.path === 'allinone/latest.js',
     display: {
       name: '洋仔聚合音源',
       author: '洋仔',
@@ -113,7 +115,7 @@ const CORE_SPECS = [
   },
   {
     id: 'xiaohuozei-merged',
-    match: c => (c.repo === 'xiaohuozei999/lx-music-source' && /^source\//.test(c.path)) || /洛雪合并/.test(c.meta.name),
+    match: c => c.repo === 'xiaohuozei999/lx-music-source' && /^source\/lx-music-merged[^/]*\.js$/i.test(c.path),
     display: {
       name: '洛雪合并聚合源',
       author: 'xiaohuozei999',
@@ -315,6 +317,11 @@ const main = async() => {
   const newCache = {}
   const candidates = []
   const manifestByKey = new Map()
+  let identities = {}
+  try {
+    const storedIdentities = JSON.parse(fs.readFileSync(IDENTITIES_FILE, 'utf8'))
+    if (storedIdentities && typeof storedIdentities === 'object' && !Array.isArray(storedIdentities)) identities = storedIdentities
+  } catch {}
 
   // 读取 ryxiang 手工维护的清单，补齐 fish 等由官方站点分发的最新版信息
   try {
@@ -324,14 +331,9 @@ const main = async() => {
       const parsed = parseRawGithubUrl(plugin.url)
       if (!parsed || !/^[a-z0-9_.-]+\/[a-z0-9_.-]+$/i.test(parsed.repo)) continue
       const key = `${parsed.repo}:${parsed.path}`
+      // 清单只能补充已纳入白名单仓库的元信息，不能借清单把任意外部仓库加入抓取列表。
+      if (!REPO_SPECS.some(spec => spec.repo === parsed.repo && spec.pick(parsed.path))) continue
       manifestByKey.set(key, plugin)
-      if (!REPO_SPECS.some(spec => spec.repo === parsed.repo && spec.pick(parsed.path))) {
-        // manifest 指向的额外脚本也纳入
-        const extraSpec = { repo: parsed.repo, ref: parsed.ref || 'main', priority: 0, pick: p => p === parsed.path }
-        if (!REPO_SPECS.some(spec => spec.repo === extraSpec.repo && spec.ref === extraSpec.ref && spec.pick(parsed.path))) {
-          REPO_SPECS.push(extraSpec)
-        }
-      }
     }
     console.log(`manifest ryxiang: ${manifest.plugins?.length ?? 0} plugins`)
   } catch (err) {
@@ -605,20 +607,27 @@ const main = async() => {
   for (const [logicalKey, group] of groups) {
     const id = `src-${sha256(Buffer.from(logicalKey)).slice(0, 12)}`
     const previous = prevEntries.get(id)
+    let identity = identities[id]
+    // 身份绑定持久化在 source-center/source-identities.json，源下架后也不会丢失首次来源仓库。
+    if (!identity && previous) {
+      const inferredRepo = getRepoFromEntry(previous)
+      if (inferredRepo) {
+        identity = { logicalKey, repo: inferredRepo, boundAt: new Date().toISOString() }
+        identities[id] = identity
+      }
+    }
     let pool = group
-    if (previous) {
+    if (identity) {
       // 已存在的逻辑身份绑定首次来源仓库：其他仓库即使同名且版本更高，也不能接管这个 ID。
-      const previousRepo = getRepoFromEntry(previous)
-      if (previousRepo) {
-        pool = group.filter(candidate => candidate.repo === previousRepo)
-        if (!pool.length) {
-          if (failedRepos.has(previousRepo)) nextEntries.push({ ...previous })
-          continue
-        }
+      pool = group.filter(candidate => candidate.repo === identity.repo)
+      if (!pool.length) {
+        if (failedRepos.has(identity.repo) && previous) nextEntries.push({ ...previous })
+        continue
       }
     }
     pool.sort(compareCandidates)
     const best = pool[0]
+    if (!identity) identities[id] = { logicalKey, repo: best.repo, boundAt: new Date().toISOString() }
     const manifestCandidate = pool.find(c => c.fromManifest)
     const description = (manifestCandidate?.manifestDescription && manifestCandidate.manifestDescription.length > cleanText(best.meta.description, 200).length)
       ? manifestCandidate.manifestDescription
@@ -686,6 +695,10 @@ const main = async() => {
   if (Number.isNaN(Date.parse(expiresAt))) throw new Error(`Invalid SOURCE_INDEX_EXPIRES_AT: ${expiresAt}`)
   const sameSources = previous && canonicalStringify(sourcesForCompare) === canonicalStringify(prevSourcesForCompare)
   const sameMetadata = previous?.indexRevision === previous?.catalogRevision && previous?.expiresAt === expiresAt
+  const identitiesText = `${JSON.stringify(identities, null, 2)}\n`
+  let previousIdentitiesText = ''
+  try { previousIdentitiesText = fs.readFileSync(IDENTITIES_FILE, 'utf8') } catch {}
+  if (identitiesText !== previousIdentitiesText) fs.writeFileSync(IDENTITIES_FILE, identitiesText, 'utf8')
   if (sameSources && sameMetadata) {
     console.log('sources-index.json is unchanged; keeping existing signature.')
     return
