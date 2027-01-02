@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:45:37.542Z",
+  "updatedAt": "2027-01-02T15:52:52.257Z",
   "files": {
     "BeYourDreams/lx-music-source:aggregator/latest.js": {
       "blobSha": "f0cb14cc9ac5aa579b3df579792c6e7a37974f99",
@@ -1454,31 +1454,99 @@
       "blobSha": "97b765159eaacd082daaff65136950a3d5b5de21",
       "invalid": true
     },
-    "moxi5445/lx-music-cloud:members/fish-music.js": {
-      "blobSha": "0c1086e046709b2ce78fbaf92833afaf899de50b",
-      "invalid": true
-    },
-    "moxi5445/lx-music-cloud:members/hywmusic-gongyi.js": {
-      "blobSha": "28b3ec33a3ebe2614afaea3de67e2ff2b90b6eb6",
-      "size": 23675,
-      "sha256": "ddff15ce12d98f593cb3681e234fff486a3046738f2f2b405aec467337f47cfb",
+    "liuyunss/LX-source:dialen.js": {
+      "blobSha": "e9303a544d2e2bd12cbdf3d7be14b9492c34c6b9",
+      "size": 32557,
+      "sha256": "c7e918a1a2008874752a6f7439694bfe3e1320aab0a500bcf6cb8969bb81e64d",
       "meta": {
-        "name": "HYWmusic_公益版",
-        "version": "v1.3.0",
-        "author": "Ryn",
-        "description": "qq群：1094095648；965503129",
-        "homepage": "https://github.com/Macrohard0001/HYWmusic_source"
+        "name": "Dialen音源",
+        "version": "v1.0.11",
+        "author": "Dialen",
+        "description": "按平台实测优选的多线回退音源：每条播放链接交付前先验真（状态/类型/大小对时长），拒绝占位与试听片段",
+        "homepage": ""
       }
     },
-    "moxi5445/lx-music-cloud:members/lx-music-source-260925-43bec2.js": {
-      "blobSha": "9072550b4b65d8a5135201a86c404e7873719202",
-      "size": 21421,
-      "sha256": "12d7a289647b4f4ff8b94d4b27d06a55b7ca9b9be6ac89c602cac2052eced723",
+    "liuyunss/LX-source:fish-music.js": {
+      "blobSha": "1a0bfa2edb6ec5fcee1677e86830cdc53f0c472e",
+      "invalid": true
+    },
+    "liuyunss/LX-source:juhe.js": {
+      "blobSha": "607dadec9f994d2801906e084b2f8c3b1a18ef89",
+      "size": 819242,
+      "sha256": "775372aae6d2b06f037a42306728eb51ba5a373844dd301456c9aacda85c66c4",
       "meta": {
-        "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
-        "version": "260925",
-        "author": "hello world",
-        "description": "每天都要开心哦,无论如何...",
+        "name": "多源聚合音源",
+        "version": "2.0.0",
+        "author": "LX-source (子源作者: 大鱼吃小鱼/星尘/本地定制/Koneko×HYW)",
+        "description": "fish_music + 星尘 + 轻量 + K×H 四源并发聚合，同平台任一成功即返回（子源代码原样内嵌，版权归各原作者，见各段头部注释）",
+        "homepage": "https://github.com/liuyunss/LX-source"
+      }
+    },
+    "liuyunss/LX-source:kh.js": {
+      "blobSha": "52ed638ee36902879cd8f932e2e0a3cf953aea8b",
+      "size": 68271,
+      "sha256": "5c0fd239110e4835533d7f289ad895cae2ded3917af501db0650f08f592265ea",
+      "meta": {
+        "name": "K×H测试",
+        "version": "1.7.17",
+        "author": "HYW & Koneko",
+        "description": "Koneko×HYW音源技术测试音源 - 多源聚合 + 多链路回退，支持 5 大平台，集成加密保护",
+        "homepage": "Miao-moe"
+      }
+    },
+    "liuyunss/LX-source:qingliang.js": {
+      "blobSha": "137716abd28c6ec3449ee661e686816f30545370",
+      "size": 26416,
+      "sha256": "f5d589c4ebe583800b25fe12e35dfd4f807f1758bfbea83054df4b9a4f95aa29",
+      "meta": {
+        "name": "轻量音源（四平台多源并行）",
+        "version": "2.1.0",
+        "author": "本地定制",
+        "description": "QQ/网易/酷狗/酷我多线路并发取链，谁先通过音频头校验用谁；含超时取消与冷却。",
+        "homepage": ""
+      }
+    },
+    "liuyunss/LX-source:sixyin-v1.2.1.js": {
+      "blobSha": "4988335fd7c257a99a36523de74d1b57da507282",
+      "invalid": true
+    },
+    "liuyunss/LX-source:xingchen.js": {
+      "blobSha": "33a16a345ce7a8880fc474613c0904b5780bf48e",
+      "size": 76541,
+      "sha256": "ec53e8e43c8a1c0161b10cfe56746b344559c795c709c58f9a986e4d9c772113",
+      "meta": {
+        "name": "星尘音乐源",
+        "version": "1.1.0",
+        "author": "",
+        "description": "全平台多源音源 · 星尘自研调度内核，多接口竞速、校验、缓存、打分",
+        "homepage": ""
+      }
+    },
+    "moxi5445/lx-music-cloud:members/fish-music.js": {
+      "blobSha": "5b9989ea5708772e74fbef6dfae19ca62f874038",
+      "invalid": true
+    },
+    "moxi5445/lx-music-cloud:members/jiexiangjuhesource.js": {
+      "blobSha": "75343f7c6b20fb81d5b1e8b821f6a57f7ec5977c",
+      "size": 93661,
+      "sha256": "46a151119f72e2b04e7fa1a42baf2208f82be5d94c0c1b580eab5b23e754149d",
+      "meta": {
+        "name": "杰翔聚合音源",
+        "version": "2.3.0",
+        "author": "https://qm.qq.com/cgi-bin/qm/qr?k=dEBGYbmu1lIRp7bAgHFim0W1uDsYl9v5&jump_from=webapi&authKey=fmTG96MhfqDQ5KARA/OvnuWAigCAloClvYhtSiEQd0jQneXmGons54BwlAh1+bUi",
+        "description": "全平台支持flac，wy，qq，kw，kg支持母带",
+        "homepage": "https://github.com/haonanren118/jiexiang-Music-Source"
+      }
+    },
+    "moxi5445/lx-music-cloud:members/juhesource.js": {
+      "blobSha": "18d4ccd04537137996e6f66640ca6668444c99de",
+      "size": 61762,
+      "sha256": "c630fa29c6f7f1b7edd6b7a17b0e122cae475161d1e055d5082a8a250197f1c2",
+      "meta": {
+        "name": "豆包定制[聚合音源]",
+        "version": "11.11 接口满编版",
+        "author": "豆包定制",
+        "description": "v11.11接口满编版：溯音酷我128k恢复(10-15实测Range 206可播)，kw 128k五路兜底(溯音酷我/星海后端/酷我官方/长青/念心)满编；探测歌曲池轮换(晴天/海阔天空/稻香)防单曲被风控误判；v11.10双音质分域探测/音质校验/音质优先保持",
         "homepage": ""
       }
     },
@@ -1675,6 +1743,178 @@
       }
     },
     "pdone/lx-music-source:yuningxi/latest.js": {
+      "blobSha": "9533139cd3a2f80b3a6d997982b8b69ad3572613",
+      "invalid": true
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/changqing/latest.js": {
+      "blobSha": "559123ad822201b2e7c21fc3176a1176785280c2",
+      "size": 27645,
+      "sha256": "6a942987c1e111a113376fbf8ff9fb677c487058f16ce792779c72f69c4ed6de",
+      "meta": {
+        "name": "长青SVIP音源",
+        "version": "1.3.0",
+        "author": "SVIP",
+        "description": "音源更新，关注微信公众号: 元力菌",
+        "homepage": "微信公众号: 元力菌"
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/feichangdao/latest.js": {
+      "blobSha": "c1724ef140e03bdca336bb92c397c4d0a5a26199",
+      "size": 17846,
+      "sha256": "49486cab064e64d5ad63723e670c44ee55eadadcc790ccf493351fbde64284d7",
+      "meta": {
+        "name": "非常刀",
+        "version": "v5",
+        "author": "群主要进去",
+        "description": "聚合音源，进群链接 https://t.me/gydjlfk",
+        "homepage": ""
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/fish/latest.js": {
+      "blobSha": "1a0bfa2edb6ec5fcee1677e86830cdc53f0c472e",
+      "invalid": true
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/flower/latest.js": {
+      "blobSha": "4be6e47f3e1365d9b817129f6ae1355ea7676721",
+      "invalid": true
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/grass/latest.js": {
+      "blobSha": "97b765159eaacd082daaff65136950a3d5b5de21",
+      "invalid": true
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/helloworld/latest.js": {
+      "blobSha": "9072550b4b65d8a5135201a86c404e7873719202",
+      "size": 21421,
+      "sha256": "12d7a289647b4f4ff8b94d4b27d06a55b7ca9b9be6ac89c602cac2052eced723",
+      "meta": {
+        "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
+        "version": "260925",
+        "author": "hello world",
+        "description": "每天都要开心哦,无论如何...",
+        "homepage": ""
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/huanyin/latest.js": {
+      "blobSha": "e4970d8cdb6445cf307308e37b42a06d8373e332",
+      "size": 7316,
+      "sha256": "4a81129240ecae3ebf6b42f28c73e2d37bbcb6fccac9a73a401d90cdd36bee5f",
+      "meta": {
+        "name": "幻音音源",
+        "version": "v3",
+        "author": "竹佀",
+        "description": "",
+        "homepage": ""
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/huibq/latest.js": {
+      "blobSha": "f2028068db448a9e0b738106112eb300bcefbcc2",
+      "size": 2727,
+      "sha256": "a9adeb456690b523008038224091cee31977606302d79082eb06adb3c75c9146",
+      "meta": {
+        "name": "Huibq_lxmusic源",
+        "version": "v1.2.0",
+        "author": "Huibq",
+        "description": "Github搜索“洛雪音乐音源”，禁止批量下载！",
+        "homepage": ""
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/hyw/latest.js": {
+      "blobSha": "023e0bcf40edebb33613d557c399abe5430eb1bc",
+      "size": 12082,
+      "sha256": "0f48bdab4205e4423397f970b926565085a5af4f3b8a8a19f4cdc0e755647cd5",
+      "meta": {
+        "name": "HYWmusic_公益版",
+        "version": "v1.2.0",
+        "author": "Ryn",
+        "description": "qq群：1094095648；965503129",
+        "homepage": "https://github.com/Macrohard0001/HYWmusic_source"
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/jiexiang/latest.js": {
+      "blobSha": "389b95d0359ccd1f1c3edace490ccb32fa9f4f20",
+      "size": 91493,
+      "sha256": "a4f25710ea8c993e20626df2345fb933607eb4b91b794bd323f954e7085b94df",
+      "meta": {
+        "name": "杰翔聚合音源",
+        "version": "2.3.0",
+        "author": "https://qm.qq.com/cgi-bin/qm/qr?k=dEBGYbmu1lIRp7bAgHFim0W1uDsYl9v5&jump_from=webapi&authKey=fmTG96MhfqDQ5KARA/OvnuWAigCAloClvYhtSiEQd0jQneXmGons54BwlAh1+bUi",
+        "description": "全平台支持flac，wy，qq，kw，kg支持母带",
+        "homepage": "https://github.com/haonanren118/jiexiang-Music-Source"
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/juhe/latest.js": {
+      "blobSha": "da25829e493dd37554aecc9e59b2272eb75874b8",
+      "size": 994,
+      "sha256": "f7a661f01af7ea23035d5fac3b89d7c756372fc8a64bbfd649918f8a101cbf33",
+      "meta": {
+        "name": "聚合API接口 (CF)",
+        "version": "3",
+        "author": "lerd",
+        "description": "v3",
+        "homepage": ""
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/qdy/latest.js": {
+      "blobSha": "d861aa245dfe83a64ec55f3a51351f844335de4e",
+      "size": 31090,
+      "sha256": "213f73232562b528826dd97601e74212b517014e06fd614b28d8d8aa0dda400c",
+      "meta": {
+        "name": "全豆要[聚合音源]",
+        "version": "9.3 93特供版 DeepSeek优化",
+        "author": "全豆要 and Gemini优化 Toskysun去混淆 TZB679兼容性处理",
+        "description": "迭代9.3版本，聚合 星海/溯音/念心/长青/歌一刀专属汽水音乐，多链路自动回退",
+        "homepage": ""
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/qingliang/latest.js": {
+      "blobSha": "137716abd28c6ec3449ee661e686816f30545370",
+      "size": 26416,
+      "sha256": "f5d589c4ebe583800b25fe12e35dfd4f807f1758bfbea83054df4b9a4f95aa29",
+      "meta": {
+        "name": "轻量音源（四平台多源并行）",
+        "version": "2.1.0",
+        "author": "本地定制",
+        "description": "QQ/网易/酷狗/酷我多线路并发取链，谁先通过音频头校验用谁；含超时取消与冷却。",
+        "homepage": ""
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/suyin/latest.js": {
+      "blobSha": "e6b7f1f46c7e9934743b9286eb979405f123ec67",
+      "size": 17656,
+      "sha256": "d10c9c28823b5c2ce4e3fef3b25b8ff16d2d165bd0883e2b866900ef7c0dc0ee",
+      "meta": {
+        "name": "溯音音源",
+        "version": "v1",
+        "author": "竹佀",
+        "description": "集成QQ、网易、酷我、咪咕音乐平台 ，QQ群1078955749",
+        "homepage": ""
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/xinghai/latest.js": {
+      "blobSha": "e42d29f4580d8111f98736f31ef5af83fd8f22cb",
+      "size": 25535,
+      "sha256": "32354bd9c539e15c96cf3c3bbeff862ea446b17097eb40730ed0a14b3f400cee",
+      "meta": {
+        "name": "星海音乐源",
+        "version": "v3.2.23",
+        "author": "万去了了 / 科学大魔王",
+        "description": "GDAPI | 聚合 | ChKSz API | 全平台支持 24bit FLAC；QQ 音源部分时段不可用（会尽量维持）｜建议与反馈：https://yy.kxwa.top/survey.php?k=192ee708d4721bc9077f8f1738296c1b",
+        "homepage": "https://zddyr.top/"
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/xinglan/latest.js": {
+      "blobSha": "f12581f4d2b05b6585480fd3436595836f91040a",
+      "size": 74386,
+      "sha256": "d186346cec8f813dc447bebcc4d5a29a5ad41f62c90102edb196d67cc870eaf2",
+      "meta": {
+        "name": "星澜聚合音源 (StellarWave)",
+        "version": "v4.0.2",
+        "author": "星澜团队",
+        "description": "星澜 v4.0.2 与墨澜 v2.3.6 融合版：落月 QQ 主线路 + 云记（海堂）/HYWmusic/星海/念心等备用后端，支持母带/全景声/汽水音乐",
+        "homepage": "https://github.com/your-repo/StellarWave"
+      }
+    },
+    "ryuusyouhi/Coda-LX-Music-Monitor:Sources/yuningxi/latest.js": {
       "blobSha": "9533139cd3a2f80b3a6d997982b8b69ad3572613",
       "invalid": true
     },
@@ -1880,6 +2120,42 @@
         "author": "万去了了 / 科学大魔王",
         "description": "GDAPI | 聚合 | ChKSz API | 全平台支持 24bit FLAC；QQ 音源部分时段不可用（会尽量维持）｜建议与反馈：https://yy.kxwa.top/survey.php?k=192ee708d4721bc9077f8f1738296c1b",
         "homepage": "https://zddyr.top/"
+      }
+    },
+    "shiliu6924/lx-music-source:墨澜2.4.0.js": {
+      "blobSha": "dc532312a1b4047ddbcf77591f5768100af0449b",
+      "size": 126684,
+      "sha256": "0caf26e8d20b6546c0487c7f69701926b52140f3c0be5138580d7ceddfc8cc2e",
+      "meta": {
+        "name": "墨澜聚合音源",
+        "version": "2.4.0",
+        "author": "白姬9527(2449067834)",
+        "description": "全平台支持flac，qq/wy/kw/kg/mg支持母带，新增汽水音乐",
+        "homepage": "https://github.com/baiji6/molanyinyueyuan"
+      }
+    },
+    "shiliu6924/lx-music-source:星海3.2.23.js": {
+      "blobSha": "e42d29f4580d8111f98736f31ef5af83fd8f22cb",
+      "size": 25535,
+      "sha256": "32354bd9c539e15c96cf3c3bbeff862ea446b17097eb40730ed0a14b3f400cee",
+      "meta": {
+        "name": "星海音乐源",
+        "version": "v3.2.23",
+        "author": "万去了了 / 科学大魔王",
+        "description": "GDAPI | 聚合 | ChKSz API | 全平台支持 24bit FLAC；QQ 音源部分时段不可用（会尽量维持）｜建议与反馈：https://yy.kxwa.top/survey.php?k=192ee708d4721bc9077f8f1738296c1b",
+        "homepage": "https://zddyr.top/"
+      }
+    },
+    "shiliu6924/lx-music-source:星澜4.0.1.js": {
+      "blobSha": "d903009378ef35a21c5e58dd754488ffab892dbf",
+      "size": 73820,
+      "sha256": "d44e20b6687e7bcdc9c2f0c1ef9bd9d34f1f73b2fb97a891a26b4e8b174ce369",
+      "meta": {
+        "name": "星澜聚合音源 (StellarWave)",
+        "version": "v4.0.1",
+        "author": "星澜团队",
+        "description": "星澜 v4.0.0 与墨澜 v2.3.5 融合版：云记（海堂）主线路 + 星海/念心/酷狗等备用后端，支持母带/全景声/汽水音乐",
+        "homepage": "https://github.com/your-repo/StellarWave"
       }
     },
     "szyshr199312/lx-source:allinone/latest.js": {
@@ -2150,6 +2426,62 @@
         "homepage": ""
       }
     },
+    "wycch12345/lx-source-auto:sources/fish.js": {
+      "blobSha": "6eeab1fb59c413caa9365f1c8733517bbecc2bec",
+      "invalid": true
+    },
+    "wycch12345/lx-source-auto:sources/flower.js": {
+      "blobSha": "4be6e47f3e1365d9b817129f6ae1355ea7676721",
+      "invalid": true
+    },
+    "wycch12345/lx-source-auto:sources/heimusic.js": {
+      "blobSha": "8a1d08411243ce71672c544add21c91560617228",
+      "size": 68588,
+      "sha256": "cd87938c782444dbb238d21b1f3f1a88a59c16e2905d3ed41e8a65c49dc77b62",
+      "meta": {
+        "name": "Hei Music聚合源",
+        "version": "v2.2.2-261031-fix",
+        "author": "Compile by CatXiaolan",
+        "description": "聚合自公开接口 Q群516649104",
+        "homepage": ""
+      }
+    },
+    "wycch12345/lx-source-auto:sources/huibq.js": {
+      "blobSha": "f2028068db448a9e0b738106112eb300bcefbcc2",
+      "size": 2727,
+      "sha256": "a9adeb456690b523008038224091cee31977606302d79082eb06adb3c75c9146",
+      "meta": {
+        "name": "Huibq_lxmusic源",
+        "version": "v1.2.0",
+        "author": "Huibq",
+        "description": "Github搜索“洛雪音乐音源”，禁止批量下载！",
+        "homepage": ""
+      }
+    },
+    "wycch12345/lx-source-auto:sources/molan.js": {
+      "blobSha": "498f358f05ec1e16a2590ab6929a47ba2303da71",
+      "size": 88879,
+      "sha256": "9667af5501684e6948d8a24d20269cc90af6aa0fc196f2e6b8534f82ef053dd2",
+      "meta": {
+        "name": "墨澜聚合音源",
+        "version": "2.3.0",
+        "author": "白姬9527(2449067834)",
+        "description": "全平台支持flac，wy，qq，kw，kg支持母带",
+        "homepage": "https://github.com/baiji6/molanyinyueyuan"
+      }
+    },
+    "wycch12345/lx-source-auto:sources/xinghai.js": {
+      "blobSha": "e42d29f4580d8111f98736f31ef5af83fd8f22cb",
+      "size": 25535,
+      "sha256": "32354bd9c539e15c96cf3c3bbeff862ea446b17097eb40730ed0a14b3f400cee",
+      "meta": {
+        "name": "星海音乐源",
+        "version": "v3.2.23",
+        "author": "万去了了 / 科学大魔王",
+        "description": "GDAPI | 聚合 | ChKSz API | 全平台支持 24bit FLAC；QQ 音源部分时段不可用（会尽量维持）｜建议与反馈：https://yy.kxwa.top/survey.php?k=192ee708d4721bc9077f8f1738296c1b",
+        "homepage": "https://zddyr.top/"
+      }
+    },
     "xiaohuozei999/lx-music-source:source/lx-music-merged-v1.js": {
       "blobSha": "0e88df9a2a0d70f801ac8a217f9b09b7c066dad0",
       "size": 311369,
@@ -2260,6 +2592,10 @@
     },
     "xzh767/lxmusic-source-all:fish_music v1.10.1.js": {
       "blobSha": "6eeab1fb59c413caa9365f1c8733517bbecc2bec",
+      "invalid": true
+    },
+    "xzh767/lxmusic-source-all:fish_music v1.10.11.js": {
+      "blobSha": "9847df12f4fb49dc3941305221997d130a81e93b",
       "invalid": true
     },
     "xzh767/lxmusic-source-all:gdstudio音乐源 v1.0.1（仅支持网易）.js": {
@@ -2442,6 +2778,18 @@
         "homepage": ""
       }
     },
+    "xzh767/lxmusic-source-all:六源合-v1.7.7.js": {
+      "blobSha": "1f694d8d0f6da1c3615be0d92e2df2cc38663bf9",
+      "size": 278956,
+      "sha256": "0059710d877742a8776c0304a8c9097e9bc6aa1896565119a38c0cc7d3ed97b0",
+      "meta": {
+        "name": "六源合一",
+        "version": "1.7.7",
+        "author": "hebijunge",
+        "description": "六源合一 · 洛雪 LX 自定义源 (globalThis.lx / send / EVENT_NAMES)",
+        "homepage": "https://github.com/hebijunge/musicfree-plugins"
+      }
+    },
     "xzh767/lxmusic-source-all:六源合一 v1.7.4.js": {
       "blobSha": "4db7f90d6ff6d6e8329471274c691dad723f031d",
       "invalid": true
@@ -2534,6 +2882,18 @@
         "homepage": "https://github.com/baiji6/molanyinyueyuan"
       }
     },
+    "xzh767/lxmusic-source-all:墨澜音乐源v2.5.2-新年快乐.js": {
+      "blobSha": "a7f9f9a7bc4ada7e9de153793d6587664a43a37c",
+      "size": 578575,
+      "sha256": "28d9983e10a5793c636464333c4648b0306ffa56da4ec8820f49121026099c62",
+      "meta": {
+        "name": "墨澜聚合音源",
+        "version": "2.5.2",
+        "author": "白姬9527(2449067834)",
+        "description": "全平台支持flac，qq/wy/kw/kg/mg支持母带，新增汽水音乐、波点音乐",
+        "homepage": "https://github.com/baiji6/molanyinyueyuan"
+      }
+    },
     "xzh767/lxmusic-source-all:宇宙音源 v1.0.3.js": {
       "blobSha": "f1c19eaf2f6397681744fe6d3b7c321a5c49d313",
       "size": 20129,
@@ -2567,6 +2927,18 @@
         "version": "7.0.1",
         "author": "电狗（原音源）/ 移植：风宝 / QQ 修复：-",
         "description": "安妮独家音源 V7 移植到洛雪的音乐源",
+        "homepage": ""
+      }
+    },
+    "xzh767/lxmusic-source-all:安妮独家音源-v7.2.js": {
+      "blobSha": "5404512c9be799b65c0bee72f73d5ea4eb7b8e40",
+      "size": 17237,
+      "sha256": "59cada12544c819976a39dd733ff8334685e6464deb2b27d64329e0839abb46a",
+      "meta": {
+        "name": "安妮独家音源",
+        "version": "7.2",
+        "author": "南希",
+        "description": "作者QQ192353252和2609805956",
         "homepage": ""
       }
     },
@@ -2720,6 +3092,18 @@
         "author": "https://qm.qq.com/cgi-bin/qm/qr?k=dEBGYbmu1lIRp7bAgHFim0W1uDsYl9v5&jump_from=webapi&authKey=fmTG96MhfqDQ5KARA/OvnuWAigCAloClvYhtSiEQd0jQneXmGons54BwlAh1+bUi",
         "description": "全平台支持flac，wy，qq，kw，kg支持母带",
         "homepage": "https://github.com/haonanren118/jiexiang-Music-Source"
+      }
+    },
+    "xzh767/lxmusic-source-all:杰翔音乐源2.5.0.js": {
+      "blobSha": "fd40560981e3d3e61e086c045809aaebe19c8303",
+      "size": 64858,
+      "sha256": "9357f80ee5ed2a6c0a7fe9f32cca40bd924ea30b11d1c20a85f08252506ec6fe",
+      "meta": {
+        "name": "杰翔聚合音源",
+        "version": "2.5.0",
+        "author": "https://qm.qq.com/cgi-bin/qm/qr?k=dEBGYbmu1lIRp7bAgHFim0W1uDsYl9v5&jump_from=webapi&authKey=fmTG96MhfqDQ5KARA/OvnuWAigCAloClvYhtSiEQd0jQneXmGons54BwlAh1+bUi",
+        "description": "全平台聚合音源：QQ/网易云/酷我/酷狗/咪咕多后端并发取链；咪咕 2.5.0 起改用官方 h5 v2.4 接口",
+        "homepage": "https://github.com/baiji6/molanyinyueyuan"
       }
     },
     "xzh767/lxmusic-source-all:栖弦Dev1.1.2蛊.js": {

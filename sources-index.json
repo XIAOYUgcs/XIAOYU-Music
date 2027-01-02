@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": 14,
-  "indexRevision": 14,
+  "catalogRevision": 15,
+  "indexRevision": 15,
   "expiresAt": "2027-02-16T23:59:59.000Z",
-  "catalogVersion": "2027.01.02-14",
-  "updatedAt": "2027-01-02T14:30:52.254Z",
+  "catalogVersion": "2027.01.02-15",
+  "updatedAt": "2027-01-02T15:52:52.791Z",
   "sources": [
     {
       "id": "pdone-allinone",
@@ -391,25 +391,6 @@
       "tags": [
         "聚合",
         "多平台",
-        "精选"
-      ],
-      "updatedAt": "2027-01-02"
-    },
-    {
-      "id": "src-23db6b752b18",
-      "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
-      "author": "hello world",
-      "description": "每天都要开心哦,无论如何...",
-      "version": "260925",
-      "revision": 1,
-      "platforms": [
-        "lx-music"
-      ],
-      "scriptUrl": "https://raw.githubusercontent.com/moxi5445/lx-music-cloud/main/members/lx-music-source-260925-43bec2.js",
-      "sha256": "12d7a289647b4f4ff8b94d4b27d06a55b7ca9b9be6ac89c602cac2052eced723",
-      "homepage": "https://github.com/moxi5445/lx-music-cloud",
-      "trust": "checksum",
-      "tags": [
         "精选"
       ],
       "updatedAt": "2027-01-02"
@@ -923,21 +904,18 @@
     {
       "id": "src-74915b87b28d",
       "name": "安妮独家音源",
-      "author": "xzh767",
-      "description": "公益api收集整理by电狗，QQ群912385038",
-      "version": "v5",
-      "revision": 1,
+      "author": "南希",
+      "description": "作者QQ192353252和2609805956",
+      "version": "7.2",
+      "revision": 2,
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90%20v5.js",
-      "sha256": "337376552140487185c66eb3d7ffc2fc162135ed6f5a4fe683ee37f1b1799d2a",
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90-v7.2.js",
+      "sha256": "59cada12544c819976a39dd733ff8334685e6464deb2b27d64329e0839abb46a",
       "homepage": "https://github.com/xzh767/lxmusic-source-all",
       "trust": "checksum",
-      "tags": [
-        "聚合",
-        "备用"
-      ],
+      "tags": [],
       "updatedAt": "2027-01-02"
     },
     {
@@ -1257,5 +1235,5 @@
       "updatedAt": "2027-01-02"
     }
   ],
-  "signature": "drAmNSyqZUDIbEvfHLrJqAuI9Lsm+6wh4xSCjunG4YKvvwofmIDMuBNaDHIMQ4yK26iifFxjogzeGQxawFYhAg=="
+  "signature": "7zPd0SGOmNp1GyCJ2YLDqoql1GWQH0WI9v9yftWT4cUWLrEQsS/gjvhEJVzcmdgfS4fsKpvLhZRJIDbxA/zBDg=="
 }
