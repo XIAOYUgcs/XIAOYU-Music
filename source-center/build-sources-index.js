@@ -59,12 +59,19 @@ const CORE_SPECS = [
   {
     id: 'pdone-fish',
     match: c => /fish[_ -]?music/i.test(c.meta.name) || /(?:^|\/)fish(?:\/|[-_])/i.test(c.path),
+    // 仓库镜像常落后于作者自己的发布页；直接从作者公开的版本清单与脚本入口取最新版本。
+    dynamic: {
+      versionUrl: 'https://m-api.ceseet.me/version.json',
+      scriptUrl: 'https://m-api.ceseet.me/script',
+      nameRx: /^fish_music$/i,
+    },
     display: {
       name: 'fish_music 多平台音源',
       author: '大鱼吃小鱼',
-      description: '社区常用的 fish_music 多平台音源，覆盖平台较全、维护活跃。',
-      homepage: 'https://github.com/ryxiang/music-source-hub',
-      tags: ['多平台', '社区常用', '热门'],
+      description: 'fish_music 官方最新版，聚合酷我/网易云/酷狗/QQ/咪咕五大平台；自动跟随作者发布页更新。',
+      homepage: 'https://m-api.ceseet.me/',
+      scriptUrl: 'https://m-api.ceseet.me/script',
+      tags: ['多平台', '五源聚合', '社区常用', '热门'],
     },
   },
   {
@@ -453,8 +460,49 @@ const main = async() => {
     }
   }
   for (const spec of CORE_SPECS) {
-    const matched = candidates.filter(c => !used.has(c.key) && spec.match(c)).sort(compareCandidates)
-    let chosen = matched[0]
+    let chosen
+    if (spec.dynamic) {
+      try {
+        const feed = spec.dynamic
+        const feedHeaders = { 'User-Agent': 'XIAOYU-Music-SourceCenter-Builder/2.0', 'Cache-Control': 'no-cache' }
+        const versionBuffer = await fetchText(feed.versionUrl, feedHeaders, 4, 25000)
+        const versionData = JSON.parse(versionBuffer.toString('utf8'))
+        const feedVersion = cleanText(versionData.version, 40).replace(/^v/i, '')
+        if (!feedVersion) throw new Error('version feed has no version')
+        const scriptBuffer = await fetchText(feed.scriptUrl, feedHeaders, 4, 60000)
+        const meta = parseMeta(scriptBuffer.toString('utf8'))
+        if (feed.nameRx && !feed.nameRx.test(meta.name || '')) throw new Error(`unexpected script name: ${meta.name || '(missing)'}`)
+        const scriptVersion = cleanText(meta.version, 40).replace(/^v/i, '')
+        if (scriptVersion !== feedVersion) throw new Error(`version mismatch: feed=${feedVersion}, script=${scriptVersion || '(missing)'}`)
+        const fingerprint = sha256(scriptBuffer)
+        chosen = {
+          key: `official:${spec.id}`,
+          repo: 'official-feed',
+          ref: 'latest',
+          path: 'latest.js',
+          priority: 0,
+          sha256: fingerprint,
+          size: scriptBuffer.length,
+          meta,
+          fromManifest: false,
+          manifestDescription: '',
+          manifestAuthor: '',
+        }
+        console.log(`core ${spec.id}: official feed ${feedVersion} sha256=${fingerprint.slice(0, 12)} ${scriptBuffer.length} bytes`)
+      } catch (err) {
+        console.warn(`core ${spec.id}: official update feed failed: ${err.message}`)
+        const prev = prevEntries.get(spec.id)
+        if (prev) {
+          console.warn(`core ${spec.id}: keeping previous entry ${prev.version}`)
+          nextEntries.push({ ...prev })
+          continue
+        }
+      }
+    }
+    if (!chosen) {
+      const matched = candidates.filter(c => !used.has(c.key) && spec.match(c)).sort(compareCandidates)
+      chosen = matched[0]
+    }
     if (!chosen) {
       const prev = prevEntries.get(spec.id)
       if (prev) {
