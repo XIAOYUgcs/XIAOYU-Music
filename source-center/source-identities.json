@@ -1,0 +1,297 @@
+{
+  "src-233b7283f5cb": {
+    "logicalKey": "hub聚合音源",
+    "repo": "ryxiang/music-source-hub",
+    "boundAt": "2027-01-02T14:30:52.251Z"
+  },
+  "src-873795996794": {
+    "logicalKey": "宇宙音源",
+    "repo": "ryxiang/music-source-hub",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-b425f8d2ff8b": {
+    "logicalKey": "非常刀",
+    "repo": "ryxiang/music-source-hub",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-e2b534782ff2": {
+    "logicalKey": "野花音源",
+    "repo": "ryxiang/music-source-hub",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-0c2923a10e4f": {
+    "logicalKey": "野草音源",
+    "repo": "ryxiang/music-source-hub",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-cbb341ebbbd3": {
+    "logicalKey": "六源合一",
+    "repo": "ryxiang/music-source-hub",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-6d9e10ec4825": {
+    "logicalKey": "拾光音源",
+    "repo": "ryxiang/music-source-hub",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-5ee047b4da5d": {
+    "logicalKey": "墨澜聚合音源",
+    "repo": "tzo132/zeemusic-sources",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-8b66e10f3cd6": {
+    "logicalKey": "星海音乐源",
+    "repo": "ryxiang/music-source-hub",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-e64dfc6142bc": {
+    "logicalKey": "栖弦dev1.1.2蛊",
+    "repo": "tzo132/zeemusic-sources",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-0d7f04978a7a": {
+    "logicalKey": "hywmusic公益版",
+    "repo": "tzo132/zeemusic-sources",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-da8d4e9ee613": {
+    "logicalKey": "三音源融合",
+    "repo": "tzo132/zeemusic-sources",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-b91afb3a5f71": {
+    "logicalKey": "星尘音乐源",
+    "repo": "tzo132/zeemusic-sources",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-23db6b752b18": {
+    "logicalKey": "𝖧౿ᥣᥣ𝗈ԝ𝗈𝗋ᥣᑯ",
+    "repo": "moxi5445/lx-music-cloud",
+    "boundAt": "2027-01-02T14:30:52.252Z"
+  },
+  "src-87a0be0a4e79": {
+    "logicalKey": "长青svip音源",
+    "repo": "pdone/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-0a32e4829287": {
+    "logicalKey": "豆包定制",
+    "repo": "pdone/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-1ac00f9d6163": {
+    "logicalKey": "幻音音源",
+    "repo": "pdone/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-5e8b246f8321": {
+    "logicalKey": "huibqlxmusic源",
+    "repo": "pdone/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-fdf96948b3fd": {
+    "logicalKey": "聚合api接口cf",
+    "repo": "pdone/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-6d8d2991e88d": {
+    "logicalKey": "全豆要",
+    "repo": "pdone/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-b429f265adf0": {
+    "logicalKey": "轻量音源四平台多源并行",
+    "repo": "pdone/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-176739cc2bac": {
+    "logicalKey": "溯音音源",
+    "repo": "pdone/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-cc8cdd66cff7": {
+    "logicalKey": "星澜聚合音源stellarwave",
+    "repo": "pdone/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-30fe257b082e": {
+    "logicalKey": "忆音音源",
+    "repo": "guoyue2010/lxmusic-",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-12a51cba455f": {
+    "logicalKey": "统一音乐源",
+    "repo": "guoyue2010/lxmusic-",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-0a14bc2be6ca": {
+    "logicalKey": "收集の聚合接口lx版",
+    "repo": "guoyue2010/lxmusic-",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-bcfeb780ef50": {
+    "logicalKey": "春日影",
+    "repo": "guoyue2010/lxmusic-",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-208988cb6e32": {
+    "logicalKey": "多源聚合音源",
+    "repo": "liuyunss/LX-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-ff5fed91d962": {
+    "logicalKey": "1010🎵音源手机版",
+    "repo": "Lingeng27/lx-music-1010-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-ad78b6e0f624": {
+    "logicalKey": "1010🎵音源",
+    "repo": "Lingeng27/lx-music-1010-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-58b245753d7c": {
+    "logicalKey": "落雪云更新音源实测",
+    "repo": "dszz453/lx-music-sources",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-5454b6f0087c": {
+    "logicalKey": "仓库音源整合",
+    "repo": "BeYourDreams/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-a361b06e261d": {
+    "logicalKey": "杰翔聚合音源",
+    "repo": "BeYourDreams/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-e713d37b89f2": {
+    "logicalKey": "ikun音源",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-7addb1ed347f": {
+    "logicalKey": "dialen音源",
+    "repo": "dialen2/lx-music-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-fa8f5b4cfb4a": {
+    "logicalKey": "小马music",
+    "repo": "zzy6-a/lx-source",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-3e244a2466a6": {
+    "logicalKey": "gdstudio音乐源",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-be01ede6aa98": {
+    "logicalKey": "ikun公益音源",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-973c2384f499": {
+    "logicalKey": "微信公众号洛雪音乐",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-d0385c74e345": {
+    "logicalKey": "monster🐱‍🐉",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-d61321445188": {
+    "logicalKey": "新星澜音乐源",
+    "repo": "chrisaihub/car-lx-music",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-ea9fe5e82f1b": {
+    "logicalKey": "至尊源",
+    "repo": "chrisaihub/car-lx-music",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-8d9ff3412c00": {
+    "logicalKey": "回避聚合huibiaggregate",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.253Z"
+  },
+  "src-74915b87b28d": {
+    "logicalKey": "安妮独家音源",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-17fca8da119c": {
+    "logicalKey": "安妮独家音源v7洛雪版qq修复",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-42c8f300d80e": {
+    "logicalKey": "小熊猫",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-b8c01b1b39ec": {
+    "logicalKey": "屿溪-终章修复版",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-2161ca0034d6": {
+    "logicalKey": "微信公众号废材公社内部源1",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-adf48c684afb": {
+    "logicalKey": "梓澄公益音源二代",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-d9aef0eb5268": {
+    "logicalKey": "椰子音源",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-c567d242d614": {
+    "logicalKey": "無名",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-0145bc04c6a5": {
+    "logicalKey": "稳定版音源v1.0.3",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-d54226505b7b": {
+    "logicalKey": "聚合api接口",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-1a5929b78746": {
+    "logicalKey": "聚合api接口bylerddecrypt",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-ed93361bf725": {
+    "logicalKey": "聚合api接口bylerd",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-5392c9efd1d6": {
+    "logicalKey": "肥猫不肥",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-fa69ab680477": {
+    "logicalKey": "👖裤佬svip音源二改整合版",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-d63f6172135f": {
+    "logicalKey": "西瓜聚合源",
+    "repo": "xzh767/lxmusic-source-all",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  },
+  "src-d5f7b329b1f8": {
+    "logicalKey": "heimusic聚合源",
+    "repo": "wycch12345/lx-source-auto",
+    "boundAt": "2027-01-02T14:30:52.254Z"
+  }
+}
