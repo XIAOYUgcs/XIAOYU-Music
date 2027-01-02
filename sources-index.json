@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": 11,
-  "indexRevision": 11,
+  "catalogRevision": 12,
+  "indexRevision": 12,
   "expiresAt": "2027-02-16T23:59:59.000Z",
-  "catalogVersion": "2027.01.02-11",
-  "updatedAt": "2027-01-02T13:45:22.619Z",
+  "catalogVersion": "2027.01.02-12",
+  "updatedAt": "2027-01-02T13:52:41.450Z",
   "sources": [
     {
       "id": "pdone-allinone",
@@ -32,12 +32,12 @@
       "author": "大鱼吃小鱼",
       "description": "fish_music 官方最新版，聚合酷我/网易云/酷狗/QQ/咪咕五大平台；自动跟随作者发布页更新。",
       "version": "1.10.17",
-      "revision": 6,
+      "revision": 7,
       "platforms": [
         "lx-music"
       ],
       "scriptUrl": "https://m-api.ceseet.me/script",
-      "sha256": "6cff2bd91c42aa8d308ca291a6cffb4649c9d49ecfb536a41ce4df6eeb52a290",
+      "sha256": "9a2d912fc7bfc8f3320988cbc839bf8385aef95f92d4fa089d1c78e3fbfa0548",
       "homepage": "https://m-api.ceseet.me/",
       "trust": "checksum",
       "tags": [
@@ -1218,5 +1218,5 @@
       "updatedAt": "2027-01-02"
     }
   ],
-  "signature": "F929FpDWIe5ef7AmRtg03gVSeCwXS5MEHBZA+BXq/4wm8+ybj4VVTQIP+EaOntrEzEid+XwVbSaUD3JHkqkdBw=="
+  "signature": "m+qM4S2O+6ol263dXNiUeJwSayiTXmMM5Yzd6rb/FXm++Kaw7ORkNTg5UdOUiCn/EN+yxBdYEkLDAbe8rgD8DQ=="
 }
