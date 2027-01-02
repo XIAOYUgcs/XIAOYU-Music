@@ -1,49 +1,50 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": 2,
-  "indexRevision": 2,
-  "expiresAt": "2027-03-01T23:59:59.000Z",
-  "catalogVersion": "2027.01.02-2",
-  "updatedAt": "2027-01-02T05:35:04.786Z",
+  "catalogRevision": 6,
+  "indexRevision": 6,
+  "expiresAt": "2027-02-16T23:59:59.000Z",
+  "catalogVersion": "2027.01.02-6",
+  "updatedAt": "2027-01-02T08:11:46.663Z",
   "sources": [
     {
       "id": "pdone-allinone",
       "name": "仓库音源整合",
       "author": "pdone",
       "description": "pdone 仓库的整合音源，汇集多平台解析能力；适合作为日常主力源之一。",
+      "version": "v1.0.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
       "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/allinone/latest.js",
+      "sha256": "6a967cc7cdccf99c3b9f398a9926ac8fe0a484664c2cbca45918a550a3aa56cc",
       "homepage": "https://github.com/pdone/lx-music-source",
+      "trust": "checksum",
       "tags": [
         "聚合",
         "多平台"
       ],
-      "platforms": [
-        "lx-music"
-      ],
-      "trust": "checksum",
-      "version": "v1.0.0",
-      "revision": 1,
-      "sha256": "6a967cc7cdccf99c3b9f398a9926ac8fe0a484664c2cbca45918a550a3aa56cc",
       "updatedAt": "2027-01-02"
     },
     {
       "id": "pdone-fish",
       "name": "fish_music 多平台音源",
-      "author": "pdone",
+      "author": "大鱼吃小鱼",
       "description": "社区常用的 fish_music 多平台音源，覆盖平台较全、维护活跃。",
-      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/fish/latest.js",
-      "homepage": "https://github.com/pdone/lx-music-source",
-      "tags": [
-        "多平台",
-        "社区常用"
-      ],
+      "version": "1.10.11",
+      "revision": 3,
       "platforms": [
         "lx-music"
       ],
+      "scriptUrl": "https://raw.githubusercontent.com/ryxiang/music-source-hub/main/lx/fish/latest.js",
+      "sha256": "3d601fb734479e250d66fbdda0a1801df25778915de35a43178c5e9fff400815",
+      "homepage": "https://github.com/ryxiang/music-source-hub",
       "trust": "checksum",
-      "version": "1.10.1",
-      "revision": 1,
-      "sha256": "0324d943d4306937400567288608b03d892e7fad7d904fc83d86f86186d5b9af",
+      "tags": [
+        "多平台",
+        "社区常用",
+        "热门"
+      ],
       "updatedAt": "2027-01-02"
     },
     {
@@ -51,19 +52,19 @@
       "name": "杰翔聚合音源",
       "author": "pdone",
       "description": "杰翔聚合音源，支持多平台音乐解析，适合作为备用或补充来源。",
-      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js",
+      "version": "2.4.9",
+      "revision": 2,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E6%9D%B0%E7%BF%94%E8%81%9A%E5%90%88%E9%9F%B3%E6%BA%902.4.9.js",
+      "sha256": "8e090a6a712d35f93c59cae316137461970ed1ddf45a121a80cfb68f2b075e45",
       "homepage": "https://github.com/pdone/lx-music-source",
+      "trust": "checksum",
       "tags": [
         "聚合",
         "多平台"
       ],
-      "platforms": [
-        "lx-music"
-      ],
-      "trust": "checksum",
-      "version": "2.4.8",
-      "revision": 1,
-      "sha256": "088bb5d6daf0b416c01e90fe6ba011936f141ee90f11fe7aed0fd3c5b00ef563",
       "updatedAt": "2027-01-02"
     },
     {
@@ -71,39 +72,39 @@
       "name": "聚合音源 · 自动切换",
       "author": "pdone",
       "description": "按优先级自动委托多个社区上游音源的聚合器；上游可用性会影响实际效果。",
+      "version": "v2.0.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
       "scriptUrl": "https://raw.githubusercontent.com/BeYourDreams/lx-music-source/main/aggregator/latest.js",
+      "sha256": "d75edc110db389732730bfd370bcd1047c976049ae4a40bf77ee1662f6f66d19",
       "homepage": "https://github.com/BeYourDreams/lx-music-source",
+      "trust": "checksum",
       "tags": [
         "聚合",
         "自动切换"
       ],
-      "platforms": [
-        "lx-music"
-      ],
-      "trust": "checksum",
-      "version": "v2.0.0",
-      "revision": 1,
-      "sha256": "d75edc110db389732730bfd370bcd1047c976049ae4a40bf77ee1662f6f66d19",
       "updatedAt": "2027-01-02"
     },
     {
       "id": "szyshr-allinone",
       "name": "洋仔聚合音源",
-      "author": "szyshr199312",
+      "author": "洋仔",
       "description": "洋仔聚合音源，整合多平台解析能力；作者仓库同时提供 sources.json 与精简版。",
+      "version": "1.0.5",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
       "scriptUrl": "https://raw.githubusercontent.com/szyshr199312/lx-source/main/allinone/latest.js",
+      "sha256": "8df487d5903b63528613bcdacfe3a5e506f2005c5e49534d986d3417fdd22027",
       "homepage": "https://github.com/szyshr199312/lx-source",
+      "trust": "checksum",
       "tags": [
         "聚合",
         "多平台"
       ],
-      "platforms": [
-        "lx-music"
-      ],
-      "trust": "checksum",
-      "version": "1.0.5",
-      "revision": 1,
-      "sha256": "8df487d5903b63528613bcdacfe3a5e506f2005c5e49534d986d3417fdd22027",
       "updatedAt": "2027-01-02"
     },
     {
@@ -111,21 +112,1090 @@
       "name": "洛雪合并聚合源",
       "author": "xiaohuozei999",
       "description": "把多个子音源合并为一个文件的聚合源，子源以原作者仓库更新为准。",
+      "version": "1.0.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
       "scriptUrl": "https://raw.githubusercontent.com/xiaohuozei999/lx-music-source/main/source/lx-music-merged-v1.js",
+      "sha256": "4b6d8ec3f478062c6165027f38ab9835d72b488b2aaee4e71d43cda591a0b5e9",
       "homepage": "https://github.com/xiaohuozei999/lx-music-source",
+      "trust": "checksum",
       "tags": [
         "合并",
         "多平台"
       ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-233b7283f5cb",
+      "name": "hub聚合音源",
+      "author": "ryxiang",
+      "description": "动态加载本仓库收录的全部子音源（9 个），播放时并发对冲逐个尝试取链，谁先给出可用链接就用哪个；子源失效自动冷却跳过。子源清单由仓库每日同步自动维护。",
+      "version": "1.0.0",
+      "revision": 1,
       "platforms": [
         "lx-music"
       ],
+      "scriptUrl": "https://raw.githubusercontent.com/ryxiang/music-source-hub/main/lx/allinone/hub-allinone.js",
+      "sha256": "10691e78b82c536934a329608fd25686385f14e14800fff19e0bb08c9d5fb4fa",
+      "homepage": "https://github.com/ryxiang/music-source-hub",
       "trust": "checksum",
+      "tags": [
+        "聚合",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-cbb341ebbbd3",
+      "name": "六源合一",
+      "author": "hebijunge",
+      "description": "QQ音乐/网易云/酷狗/酷我/咪咕/汽水 六源合一的洛雪 LX 自定义源",
+      "version": "1.7.7",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/ryxiang/music-source-hub/main/lx/hebijunge/lx.plugin.js",
+      "sha256": "73d34d5b1636ae85c2c39e734768630f2f6bad3b7b390e42b048bbc566514764",
+      "homepage": "https://github.com/hebijunge/musicfree-plugins",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-873795996794",
+      "name": "宇宙音源",
+      "author": "Toskysun",
+      "description": "六平台聚合拼好源（作者 QQ 群 1064805856 分发，经 xzh767 收录池同步）",
+      "version": "1.0.3",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/ryxiang/music-source-hub/main/lx/cosmos/latest.js",
+      "sha256": "6361ffca64b5b427007f65069e62720820337cd5aa250d9906b8ea1cc100154e",
+      "homepage": "https://github.com/ryxiang/music-source-hub",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-6d9e10ec4825",
+      "name": "拾光音源",
+      "author": "栀夏",
+      "description": "聚合五平台、汽水音乐与 MF 转 LX 上游的自定义音源（支持 LX / MusicFree / 澜音）",
+      "version": "夏·小满",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/ryxiang/music-source-hub/main/lx/lumen/lumen.js",
+      "sha256": "53699aa7fce94e5bddb0f6183fc84a7bf22ebb453cc78b34de6dc056c8d05d95",
+      "homepage": "https://github.com/Miao-moe/Lumen-Music-Source",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-8b66e10f3cd6",
+      "name": "星海音乐源",
+      "author": "万去了了 / 科学大魔王",
+      "description": "GDAPI/ChKSz API 聚合，全平台 24bit FLAC（作者官网已不可访问，经 pdone 收录池同步）",
+      "version": "3.2.23",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/ryxiang/music-source-hub/main/lx/xinghai/latest.js",
+      "sha256": "32354bd9c539e15c96cf3c3bbeff862ea446b17097eb40730ed0a14b3f400cee",
+      "homepage": "https://zddyr.top/",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-e2b534782ff2",
+      "name": "野花音源",
+      "author": "佚名（作者不明）",
+      "description": "网络流传的匿名闭源音源（私有 API 后端），可用性以实际为准",
+      "version": "1",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/ryxiang/music-source-hub/main/lx/flower/latest.js",
+      "sha256": "15c166987edde41cf5917b3160c0ab253ff17e5e6bc6765c9eaa11a822c4aa97",
+      "homepage": "https://github.com/ryxiang/music-source-hub",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-0c2923a10e4f",
+      "name": "野草音源",
+      "author": "佚名（作者不明）",
+      "description": "网络流传的匿名闭源音源（私有 API 后端），可用性以实际为准",
+      "version": "1",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/ryxiang/music-source-hub/main/lx/grass/latest.js",
+      "sha256": "d694275f382427d3fef809fc77338ef014dc330af710cca6b3233ece8740510f",
+      "homepage": "https://github.com/ryxiang/music-source-hub",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-b425f8d2ff8b",
+      "name": "非常刀音源",
+      "author": "群主要进去",
+      "description": "多 API 聚合音源（作者 Telegram 群 t.me/gydjlfk 分发，无公开仓库）",
+      "version": "5",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/ryxiang/music-source-hub/main/lx/feichangdao/latest.js",
+      "sha256": "49486cab064e64d5ad63723e670c44ee55eadadcc790ccf493351fbde64284d7",
+      "homepage": "https://github.com/ryxiang/music-source-hub",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-5ee047b4da5d",
+      "name": "墨澜聚合音源",
+      "author": "白姬9527",
+      "description": "QQ/网易云/酷我/酷狗/咪咕 五平台 90+ 后端聚合，多后端轮询自动降级",
+      "version": "2.5.1",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_02_b840cb7dde.js",
+      "sha256": "cbe0b712611982361f0e7ff380c48ff06ca6f9e777f9293b615c0a0c19cbde73",
+      "homepage": "https://github.com/baiji6/molanyinyueyuan",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-b91afb3a5f71",
+      "name": "星尘音乐源",
+      "author": "tzo132",
+      "description": "全平台多源音源 · 星尘自研调度内核，多接口竞速、校验、缓存、打分",
+      "version": "1.1.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_04_6f254c802c.js",
+      "sha256": "ec53e8e43c8a1c0161b10cfe56746b344559c795c709c58f9a986e4d9c772113",
+      "homepage": "https://github.com/tzo132/zeemusic-sources",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-e64dfc6142bc",
+      "name": "栖弦Dev1.1.2蛊",
+      "author": "tzo132",
+      "description": "全平台多源音源",
+      "version": "橘子·最后更新·2026-11-19",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_03_45d10645f1.js",
+      "sha256": "42c54cfcee9519e5057bb08b9d56855b977d343f29c6867b1421c516e4922004",
+      "homepage": "https://github.com/tzo132/zeemusic-sources",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-0a32e4829287",
+      "name": "豆包定制[聚合音源]",
+      "author": "豆包定制",
+      "description": "v11.11接口满编版：溯音酷我128k恢复(10-15实测Range 206可播)，kw 128k五路兜底(溯音酷我/星海后端/酷我官方/长青/念心)满编；探测歌曲池轮换(晴天/海阔天空/稻香)防单曲被风控误判；v11.10双音质分域探测/音质校验/音质优先保持",
+      "version": "11.11 接口满编版",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/tzo132/zeemusic-sources/main/sources/src_01_f600412fe0.js",
+      "sha256": "c630fa29c6f7f1b7edd6b7a17b0e122cae475161d1e055d5082a8a250197f1c2",
+      "homepage": "https://github.com/tzo132/zeemusic-sources",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-23db6b752b18",
+      "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
+      "author": "hello world",
+      "description": "每天都要开心哦,无论如何...",
+      "version": "260925",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/moxi5445/lx-music-cloud/main/members/lx-music-source-260925-43bec2.js",
+      "sha256": "12d7a289647b4f4ff8b94d4b27d06a55b7ca9b9be6ac89c602cac2052eced723",
+      "homepage": "https://github.com/moxi5445/lx-music-cloud",
+      "trust": "checksum",
+      "tags": [
+        "精选"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-ad78b6e0f624",
+      "name": "1010🎵音源",
+      "author": "Lincoln",
+      "description": "五大平台(wy/tx/kw/kg/mg)聚合直链音源｜每条链路经真实取链 + HTTP Range 音频校验｜按音质能力分层 + 优先级并发 + 串行兜底｜链路健康度与实测延迟动态排序｜结果缓存｜音质自动降级｜kg/mg 支持按歌名跨平台兜底",
+      "version": "2.1.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/Lingeng27/lx-music-1010-source/main/1010.js",
+      "sha256": "ba146c0a9c489021650b08ddde2fb6f0003d791a3839ebfe22f54757c51e334e",
+      "homepage": "https://github.com/Lingeng27/lx-music-1010-source",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-ff5fed91d962",
+      "name": "1010🎵音源（手机版）",
+      "author": "Lincoln",
+      "description": "五大平台(wy/tx/kw/kg/mg)聚合直链音源｜手机/TV 端专用，强制只给 flac / 320k / 128k（手机播放器不支持 192k）｜每条链路经真实取链 + HTTP Range 音频校验｜优先级并发 + 串行兜底｜健康度降权｜结果缓存｜逐级降档",
+      "version": "2.1.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/Lingeng27/lx-music-1010-source/main/1010-mobile.js",
+      "sha256": "33f30839cf12d0f37f8bc60f537d0260f725af8ac793a69ed12fbc355bb50050",
+      "homepage": "https://github.com/Lingeng27/lx-music-1010-source",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-0d7f04978a7a",
+      "name": "HYWmusic_公益版",
+      "author": "Ryn",
+      "description": "qq群：1094095648；965503129",
+      "version": "v1.3.2",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/hyw/latest.js",
+      "sha256": "aed5c0cf66239f76781a68c03958bb940ba0c73b896f52c1a1b80b5c27b3a8ba",
+      "homepage": "https://github.com/Macrohard0001/HYWmusic_source",
+      "trust": "checksum",
+      "tags": [
+        "备用"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-5e8b246f8321",
+      "name": "Huibq_lxmusic源",
+      "author": "Huibq",
+      "description": "Github搜索“洛雪音乐音源”，禁止批量下载！",
+      "version": "v1.2.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/huibq/latest.js",
+      "sha256": "a9adeb456690b523008038224091cee31977606302d79082eb06adb3c75c9146",
+      "homepage": "https://github.com/pdone/lx-music-source",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-6d8d2991e88d",
+      "name": "全豆要[聚合音源]",
+      "author": "pdone",
+      "description": "迭代9.7版本，聚合 星海/溯音/念心/长青/歌一刀专属汽水音乐，多链路自动回退",
+      "version": "9.7 修复优化版",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/qdy/latest.js",
+      "sha256": "ee8470a3752be598b1215209b6f4ffd7fd53af67d54a8b458cebe110e5610911",
+      "homepage": "https://github.com/pdone/lx-music-source",
+      "trust": "checksum",
+      "tags": [
+        "聚合"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-1ac00f9d6163",
+      "name": "幻音音源",
+      "author": "竹佀",
+      "description": "幻音音源 LX Music 自定义音源",
+      "version": "v3",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/huanyin/latest.js",
+      "sha256": "4a81129240ecae3ebf6b42f28c73e2d37bbcb6fccac9a73a401d90cdd36bee5f",
+      "homepage": "https://github.com/pdone/lx-music-source",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-30fe257b082e",
+      "name": "忆音音源",
+      "author": "竹佀＆玥然OvO",
+      "description": "支持Q音网易320k",
+      "version": "v1",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/guoyue2010/lxmusic-/main/V2603_latest/%E4%B8%80%E8%88%AC-%E6%94%AF%E6%8C%81%E5%8D%95%E5%B9%B3%E5%8F%B0FLAC%E6%88%96%E5%A4%9A%E5%B9%B3%E5%8F%B0320k/%E5%BF%86%E9%9F%B3%E9%9F%B3%E6%BA%90%20v1.js",
+      "sha256": "84de7276c0180d8ad8dd778f521a37bbed6a6fd9ccd7287cb476bda04a760812",
+      "homepage": "https://github.com/guoyue2010/lxmusic-",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-0a14bc2be6ca",
+      "name": "收集の聚合接口(LX版)",
+      "author": "QZ",
+      "description": "聚合接口-来源于网络 整理:QZ",
+      "version": "1.0.0-beta",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/guoyue2010/lxmusic-/main/V2603_latest/%E8%89%AF%E5%A5%BD-%E6%94%AF%E6%8C%81%E8%87%B3%E5%B0%91%E4%B8%A4%E5%B9%B3%E5%8F%B0FLAC/%E6%94%B6%E9%9B%86%E3%81%AE%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3.js",
+      "sha256": "cd4b68b133ef8de80a75ac6f9c5d9c80b383e1fe3c364f4366553d18ca9418a5",
+      "homepage": "https://github.com/guoyue2010/lxmusic-",
+      "trust": "checksum",
+      "tags": [
+        "聚合"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-cc8cdd66cff7",
+      "name": "星澜聚合音源 (StellarWave)",
+      "author": "星澜团队",
+      "description": "星澜 v4.0.2 与墨澜 v2.3.6 融合版：落月 QQ 主线路 + 云记（海堂）/HYWmusic/星海/念心等备用后端，支持母带/全景声/汽水音乐",
+      "version": "v4.0.2",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js",
+      "sha256": "d186346cec8f813dc447bebcc4d5a29a5ad41f62c90102edb196d67cc870eaf2",
+      "homepage": "https://github.com/your-repo/StellarWave",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "备用"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-bcfeb780ef50",
+      "name": "春日影",
+      "author": "玥然OvO",
+      "description": "支持网易云，仅128k",
+      "version": "v1",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/guoyue2010/lxmusic-/main/V2603_latest/%E8%BE%83%E5%B7%AE-%E6%94%AF%E6%8C%81%E5%8D%95%E5%B9%B3%E5%8F%B0320k%E6%88%96%E5%A4%9A%E5%B9%B3%E5%8F%B0128k/%E6%98%A5%E6%97%A5%E5%BD%B1-%E5%8D%95%E5%B9%B3%E5%8F%B0128k.js",
+      "sha256": "57716d45cbf8524b6c3f2605700e15f0a25f787628bb09a938504bc9183f7dc0",
+      "homepage": "https://github.com/guoyue2010/lxmusic-",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-176739cc2bac",
+      "name": "溯音音源",
+      "author": "竹佀",
+      "description": "集成QQ、网易、酷我、咪咕音乐平台 ，QQ群1078955749",
+      "version": "v1",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/suyin/latest.js",
+      "sha256": "d10c9c28823b5c2ce4e3fef3b25b8ff16d2d165bd0883e2b866900ef7c0dc0ee",
+      "homepage": "https://github.com/pdone/lx-music-source",
+      "trust": "checksum",
+      "tags": [
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-12a51cba455f",
+      "name": "统一音乐源",
+      "author": "脚本作者：7878gyc API提供者：GDSTUDIO",
+      "description": "基于GD音乐台（music.gdstudio.xyz）的通用音乐源",
       "version": "1.0.0",
       "revision": 1,
-      "sha256": "4b6d8ec3f478062c6165027f38ab9835d72b488b2aaee4e71d43cda591a0b5e9",
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/guoyue2010/lxmusic-/main/V2603_latest/%E4%B8%80%E8%88%AC-%E6%94%AF%E6%8C%81%E5%8D%95%E5%B9%B3%E5%8F%B0FLAC%E6%88%96%E5%A4%9A%E5%B9%B3%E5%8F%B0320k/%E7%BB%9F%E4%B8%80%E9%9F%B3%E4%B9%90%E6%BA%90.js",
+      "sha256": "a18bdd58fd3f5e26d00c8c18d7b0825367f54a1c01bb8f8321ac7f5d374f1a7c",
+      "homepage": "https://github.com/guoyue2010/lxmusic-",
+      "trust": "checksum",
+      "tags": [
+        "聚合"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-fdf96948b3fd",
+      "name": "聚合API接口 (CF)",
+      "author": "lerd",
+      "description": "v3",
+      "version": "3",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/juhe/latest.js",
+      "sha256": "f7a661f01af7ea23035d5fac3b89d7c756372fc8a64bbfd649918f8a101cbf33",
+      "homepage": "https://github.com/pdone/lx-music-source",
+      "trust": "checksum",
+      "tags": [
+        "聚合"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-b429f265adf0",
+      "name": "轻量音源（四平台多源并行）",
+      "author": "本地定制",
+      "description": "QQ/网易/酷狗/酷我多线路并发取链，谁先通过音频头校验用谁；含超时取消与冷却。",
+      "version": "2.1.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/qingliang/latest.js",
+      "sha256": "f5d589c4ebe583800b25fe12e35dfd4f807f1758bfbea83054df4b9a4f95aa29",
+      "homepage": "https://github.com/pdone/lx-music-source",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台",
+        "备用"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-87a0be0a4e79",
+      "name": "长青SVIP音源",
+      "author": "SVIP",
+      "description": "音源更新，关注微信公众号: 元力菌",
+      "version": "1.3.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/changqing/latest.js",
+      "sha256": "6a942987c1e111a113376fbf8ff9fb677c487058f16ce792779c72f69c4ed6de",
+      "homepage": "https://github.com/pdone/lx-music-source",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-7addb1ed347f",
+      "name": "Dialen音源",
+      "author": "Dialen",
+      "description": "按平台实测优选的多线回退音源：每条播放链接交付前先验真（状态/类型/大小对时长），拒绝占位与试听片段",
+      "version": "v1.0.17",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/dialen2/lx-music-source/main/Dialen%E9%9F%B3%E6%BA%90-v1.0.17.js",
+      "sha256": "9d6bc2147692e078d8afd70a2db7d3cfa183fa433791a6e16eff0c40f387cd9d",
+      "homepage": "https://github.com/dialen2/lx-music-source",
+      "trust": "checksum",
+      "tags": [
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-208988cb6e32",
+      "name": "多源聚合音源",
+      "author": "dszz453",
+      "description": "fish_music + 星尘 + 轻量 + K×H 四源并发聚合，同平台任一成功即返回（子源代码原样内嵌，版权归各原作者，见各段头部注释）",
+      "version": "2.0.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/dszz453/lx-music-sources/main/sources/juhe.js",
+      "sha256": "775372aae6d2b06f037a42306728eb51ba5a373844dd301456c9aacda85c66c4",
+      "homepage": "https://github.com/liuyunss/LX-source",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台",
+        "备用"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-fa8f5b4cfb4a",
+      "name": "小马music",
+      "author": "小马",
+      "description": "QQ / 网易云 / 酷我 / 酷狗 / 咪咕 五平台，四档音质含 24bit 母带",
+      "version": "1.1.2",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/zzy6-a/lx-source/main/xiaoma-music.js",
+      "sha256": "dcfaa1d342500c6f58ab53885fe125861be9744105ea8756ba502a1fbd1ba633",
+      "homepage": "https://github.com/zzy6-a/lx-source",
+      "trust": "checksum",
+      "tags": [
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-58b245753d7c",
+      "name": "落雪云更新音源(实测)",
+      "author": "ql-lx-source",
+      "description": "启动自动拉取服务器最新实测音源配置，桌面端云端换源即时生效，移动端内置兜底+更新提醒",
+      "version": "2027.01.02",
+      "revision": 2,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/dszz453/lx-music-sources/main/sources/lx-cloud.js",
+      "sha256": "41a14bbb8d9cdda62cc31de2dbbdd44943d5271108b0cc737de73e4448d1018a",
+      "homepage": "https://github.com/moxi5445/lx-music-cloud",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-3e244a2466a6",
+      "name": "gdstudio音乐源",
+      "author": "lx-music",
+      "description": "通过 music-api.gdstudio.xyz 提供音乐播放链接",
+      "version": "1.0.1",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/gdstudio%E9%9F%B3%E4%B9%90%E6%BA%90%20v1.0.1%EF%BC%88%E4%BB%85%E6%94%AF%E6%8C%81%E7%BD%91%E6%98%93%EF%BC%89.js",
+      "sha256": "05631b29ff18a4b8688b4464abf0f38952474cd4d8d6c4149c365b0190c7fd28",
+      "homepage": "https://github.com/lyswhut/lx-music-desktop",
+      "trust": "checksum",
+      "tags": [
+        "聚合"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-be01ede6aa98",
+      "name": "ikun公益音源",
+      "author": "不知名纯鹿人",
+      "description": "Telegram:@ikun0014，QQ:607047319",
+      "version": "v103",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/ikun%E5%85%AC%E7%9B%8A%E9%9F%B3%E6%BA%90%E5%A4%87%E7%94%A8.js",
+      "sha256": "6f5c340f3db0ab337d434d64c9232a2d841e98d684ceb6bc586c3519d3ce9c42",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [
+        "备用"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-e713d37b89f2",
+      "name": "ikun音源",
+      "author": "ikunshare",
+      "description": "请不要分享此音源，谢谢 951962664",
+      "version": "v515",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/ikun_latest.js",
+      "sha256": "4062659f76981a42b0d6309ef09488660931cd14edd5acda147f5aa5d765539c",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-d0385c74e345",
+      "name": "monster🐱‍🐉",
+      "author": "哥总",
+      "description": "哥斯拉vs大金刚",
+      "version": "v1.5.5",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/monster.js",
+      "sha256": "cc1895283e3974244de969337be274c275ab4fcad50d0119f5313f3cd6d9ff07",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-da8d4e9ee613",
+      "name": "三音源融合",
+      "author": "三源融合",
+      "description": "墨澜 v2.4.1 / HelloWorld 261114 / 星海 v3.2.23 融合；平台级路由、静默降级、不弹换源",
+      "version": "9.9.9",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E4%B8%89%E9%9F%B3%E6%BA%90%E8%9E%8D%E5%90%88V9.9.9.js",
+      "sha256": "2e519b936eb7c89902af88502a584018d682140b8529c0b7b90479e126f1c5be",
+      "homepage": "https://github.com/",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-8d9ff3412c00",
+      "name": "回避聚合 (HuiBi Aggregate)",
+      "author": "回避",
+      "description": "融合多源之精华，全平台母带/全景声，智能缓存+并发/顺序Fallback，支持酷我代理解密、ChKSz API。",
+      "version": "0.0.1",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%9B%9E%E9%81%BF%E8%81%9A%E5%90%88V0.0.1.js",
+      "sha256": "9c35f66bf39c6b66e6dc64d3df27535f329a5e146fe80921406f5db910f63e33",
+      "homepage": "https://github.com/your-repo/HuiBiAggregate",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-74915b87b28d",
+      "name": "安妮独家音源",
+      "author": "xzh767",
+      "description": "公益api收集整理by电狗，QQ群912385038",
+      "version": "v5",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90%20v5.js",
+      "sha256": "337376552140487185c66eb3d7ffc2fc162135ed6f5a4fe683ee37f1b1799d2a",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "备用"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-17fca8da119c",
+      "name": "安妮独家音源 v7 洛雪版（QQ 修复）",
+      "author": "电狗（原音源）/ 移植：风宝 / QQ 修复",
+      "description": "安妮独家音源 V7 移植到洛雪的音乐源",
+      "version": "7.0.1",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90%20v7.01%20%E6%B4%9B%E9%9B%AA%E5%85%BC%E5%AE%B9%E7%89%88.js",
+      "sha256": "5618cfd2fadae256519e156c391223fc339fba6683b2c56ee34d64fb9b21f3a9",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-42c8f300d80e",
+      "name": "小熊猫",
+      "author": "xzh767",
+      "description": "小熊猫音源，如果失效请在公众号【大学资源社】中反馈",
+      "version": "v1.1.1",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%B0%8F%E7%86%8A%E7%8C%ABv1.1.1.js",
+      "sha256": "233f39d327ca9595ef7f9d48964f59ef5c11d7ce3f7ed01042c7ce497add9cb7",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-b8c01b1b39ec",
+      "name": "屿溪-终章（修复版）",
+      "author": "屿溪（接口修复：Kodi）",
+      "description": "山水两相离，此篇至终章",
+      "version": "0.1.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%B1%BF%E6%BA%AA%E7%BB%88%E7%AB%A0%E4%BF%AE%E5%A4%8DV1.js",
+      "sha256": "08f2fcd707ac0e03ac2d57a229535dd528a7dee5aa1909d03707a0cb01fa96e9",
+      "homepage": "https://www.97abc.com/",
+      "trust": "checksum",
+      "tags": [
+        "聚合"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-2161ca0034d6",
+      "name": "微信公众号：废材公社 内部源1",
+      "author": "xzh767",
+      "description": "音源更新，关注微信公众号：废材公社",
+      "version": "v1.1.2",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%BA%9F%E6%9D%90%E5%85%AC%E7%A4%BE%20%E5%86%85%E9%83%A8%E6%BA%90.js",
+      "sha256": "176ea2309a6fd17bb38323e6508b2df02da48bfa63fe8779a5378bea0dd80d6d",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [
+        "备用"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-973c2384f499",
+      "name": "微信公众号：洛雪音乐",
+      "author": "洛雪音乐",
+      "description": "音源更新，关注微信公众号：洛雪音乐",
+      "version": "3",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/lx-music-source%20V3.0.js",
+      "sha256": "8321e096f476635233bdefb9efd68bd690436ccee85b11279c1fd2e2e591c6e3",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-d61321445188",
+      "name": "新星澜音乐源",
+      "author": "曦&無名&云汀（Miao-moe）",
+      "description": "聚合五平台多后端自动兜底的自定义音源",
+      "version": "0.0.14",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/stellarwave-v0.0.14.js",
+      "sha256": "c9d1c79235414f3f484d5b62a448ed8eb40f5e82c1721a7f98279436ea49d85c",
+      "homepage": "https://github.com/Miao-moe/Stellarwave-Music-Source",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-adf48c684afb",
+      "name": "梓澄公益音源二代",
+      "author": "helloplhm-qwq & Folltoshe",
+      "description": "摆烂了，随便你们吧，反正这个没有账号",
+      "version": "1.2.3.4.5",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E6%A2%93%E6%BE%84%E5%85%AC%E7%9B%8A%E9%9F%B3%E6%BA%90%E4%BA%8C%E4%BB%A3v1.2.3.4.5.js",
+      "sha256": "80b7b7b1882d572221ade7e1acf4dd452207ee36e245aca6d31defec78ad3269",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [
+        "备用"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-d9aef0eb5268",
+      "name": "椰子音源",
+      "author": "椰椰",
+      "description": "聚合五平台与 MF 转 LX 上游的自定义音源（春·清明版）",
+      "version": "春·清明",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E6%A4%B0%E5%AD%90%E9%9F%B3%E6%BA%90%20%E6%98%A5%C2%B7%E6%B8%85%E6%98%8E.js",
+      "sha256": "46353bdc145c0cef0832538e8d7d994aae287d91b186e9d5d06d1ea1da661a20",
+      "homepage": "https://github.com/Miao-moe/Coconut-Music-Source",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-c567d242d614",
+      "name": "無名",
+      "author": "helloplhm-qwq",
+      "description": "不惊扰别人的宁静，就是慈悲；不伤害别人的自尊，就是善良 无云控，纯本地",
+      "version": "v0.0.3",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E7%84%A1%E5%90%8Dv0.0.3.js",
+      "sha256": "e881c26f25357aba1f8607f27bec566538a886910a9daf21455975a63ae419b9",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-0145bc04c6a5",
+      "name": "稳定版音源 v1.0.3",
+      "author": "LX",
+      "description": "多平台稳定获取播放链接，无调试日志",
+      "version": "1.0.3",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E7%A8%B3%E5%AE%9A%E7%89%88%E9%9F%B3%E6%BA%90%20v1.0.3.js",
+      "sha256": "5e5f39c1a51b6c005104f382b22cd0a3e0af2ba30c7003e4fd03bfcf9f6a088a",
+      "homepage": "https://lxmusic.toside.cn/mobile/custom-source",
+      "trust": "checksum",
+      "tags": [
+        "多平台",
+        "备用"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-d54226505b7b",
+      "name": "聚合API接口",
+      "author": "lerd",
+      "description": "v3.0.0",
+      "version": "3",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E8%81%9A%E5%90%88API%20V3(by%20lerd).js",
+      "sha256": "f0c56c0b274403a4b2f7fe4fe919bc0bd72e469587117a64f448ee23737e9de2",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [
+        "聚合"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-ed93361bf725",
+      "name": "聚合API接口 (by lerd)",
+      "author": "lerd",
+      "description": "理论可听全平台无损",
+      "version": "v2.0.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E8%81%9A%E5%90%88API%E6%8E%A5%E5%8F%A32.0.js",
+      "sha256": "8cd3f90d51011d2b82d9fbf8a7ffe2d087f334e6fb1ff27dfba07374db3f9acc",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-1a5929b78746",
+      "name": "聚合API接口 (by lerd)（decrypt)",
+      "author": "lerd",
+      "description": "理论可听全平台无损",
+      "version": "v2.0.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E8%81%9A%E5%90%88API%E6%8E%A5%E5%8F%A3(decrypt).js",
+      "sha256": "aa82f61e16fb32093f9bba94d3b77e91dbb5dccf6c3ed964fb6d6c92ccbcc7b1",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [
+        "聚合",
+        "多平台"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-5392c9efd1d6",
+      "name": "肥猫不肥",
+      "author": "肥猫不肥",
+      "description": "肥猫不肥",
+      "version": "肥猫不肥",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E8%82%A5%E7%8C%AB%E4%B8%8D%E8%82%A5.js",
+      "sha256": "5755672cebf555f379238082fd3746f423d6fca0bffe3f747baa65c24e9ddb25",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-ea9fe5e82f1b",
+      "name": "至尊源",
+      "author": "zhizun",
+      "description": "孙悟空自定义",
+      "version": "v0.8.4_beta5",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/zhizun.js",
+      "sha256": "ddc095aca3dc4df5a00ea6df3b84a31d17c1055fad3e1ee09edd6308ccc17210",
+      "homepage": "https://github.com/chrisaihub/car-lx-music",
+      "trust": "checksum",
+      "tags": [],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-d63f6172135f",
+      "name": "西瓜聚合源",
+      "author": "整合自多个音源",
+      "description": "聚合星海/溯音/CHKSZ/长青/念心/Huibq等10+API后端，多源自动回退",
+      "version": "v1.40",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E8%A5%BF%E7%93%9C%E8%81%9A%E5%90%88.js",
+      "sha256": "f9a084498536d3467b0ee5647b107f491ce1f60bf362ec34b9e8f625d263e84d",
+      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "trust": "checksum",
+      "tags": [
+        "聚合"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "src-fa69ab680477",
+      "name": "👖裤佬SVIP音源(二改整合版)",
+      "author": "裤佬 | 安妮 | 星海 | 墨澜",
+      "description": "基于安妮独家音源v4 + 星海音乐源v3.2.12 重构，v3.1.0 起按墨澜聚合音源 + 星海音乐源架构重写代码组织",
+      "version": "v3.1.0",
+      "revision": 1,
+      "platforms": [
+        "lx-music"
+      ],
+      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E8%A3%A4%E4%BD%ACSVIP%E9%9F%B3%E6%BA%90(%E4%BA%8C%E6%94%B9%E6%95%B4%E5%90%88%E7%89%88)%20v3.1.0.js",
+      "sha256": "575c6a9cde2db14a7ebac8e4bf1b1c04516daa598bc7a6c247796e5afe7816f4",
+      "homepage": "https://Jsnzkpg.github.io",
+      "trust": "checksum",
+      "tags": [
+        "聚合"
+      ],
       "updatedAt": "2027-01-02"
     }
   ],
-  "signature": "2S+Xxqur64OkNmflPhbgwyGZtqx8PU9G1B1b6uVUIWP4zMF2mH4Qg32AbnQkWX3uCBzRwSb8ej/gmjzAlauoCQ=="
+  "signature": "W7e36nApilv428/zK+W6hZeeZYk6T9jDwSHThtcar/4k+fVb93xHw0Zk7Qkappd126z8QOshH8Vjq0XrP4dnCQ=="
 }
