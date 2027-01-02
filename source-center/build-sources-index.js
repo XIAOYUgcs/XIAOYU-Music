@@ -41,6 +41,10 @@ const REPO_SPECS = [
   { repo: 'chrisaihub/car-lx-music', ref: 'main', priority: 4, pick: p => /^public\/sources\/[^/]+\.js$/.test(p) },
   { repo: 'cdyUuu/lx-music-xinghai-source', ref: 'main', priority: 5, pick: p => /^[^/]+\.js$/.test(p) },
   { repo: 'firely26710/molan-latest', ref: 'main', priority: 5, pick: p => /^latest\.js$/.test(p) },
+  { repo: 'shiliu6924/lx-music-source', ref: 'main', priority: 3, pick: p => /^[^/]+\.js$/.test(p) },
+  { repo: 'liuyunss/LX-source', ref: 'master', priority: 3, pick: p => /^[^/]+\.js$/.test(p) && !/^build-/i.test(p) },
+  { repo: 'ryuusyouhi/Coda-LX-Music-Monitor', ref: 'main', priority: 3, pick: p => /^Sources\/[^/]+\/latest\.js$/.test(p) },
+  { repo: 'wycch12345/lx-source-auto', ref: 'main', priority: 4, pick: p => /^sources\/(?!anhe_)[^/]+\.js$/.test(p) },
 ]
 
 // 保留旧目录的稳定 id，用户已安装的源会随 URL/版本更新继续收到更新
@@ -334,6 +338,45 @@ const main = async() => {
     console.warn('manifest ryxiang failed:', err.message)
   }
 
+  // 每次构建都搜索 GitHub 上近期活跃的 LX Music 相关仓库，作为新音源候选；
+  // 只接受带 latest.js / sources/*.js 等明确音源布局且通过后续元信息与 LX 源特征校验的脚本。
+  if (process.env.SOURCE_AUTO_DISCOVER !== '0') {
+    const knownRepos = new Set(REPO_SPECS.map(spec => spec.repo))
+    const discovered = []
+    const since = new Date(Date.now() - 180 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10)
+    for (const query of ['lx-music-source in:name,description', 'lx-source in:name,description']) {
+      if (discovered.length >= 6) break
+      try {
+        const res = await fetchWithRetry(
+          `https://api.github.com/search/repositories?q=${encodeURIComponent(`${query} pushed:>${since}`)}&sort=updated&order=desc&per_page=20`,
+          { headers: githubHeaders() },
+          2,
+        )
+        if (!res.ok) throw new Error(`GitHub search HTTP ${res.status}`)
+        const data = await res.json()
+        for (const item of data.items ?? []) {
+          if (discovered.length >= 6) break
+          const repo = item.full_name
+          if (!repo || knownRepos.has(repo) || item.fork || item.archived) continue
+          if ((item.size ?? 0) > 8000 || (item.stargazers_count ?? 0) < 1) continue
+          if (!/lx|洛雪|落雪|音源/i.test(`${item.description ?? ''} ${item.name ?? ''}`)) continue
+          knownRepos.add(repo)
+          discovered.push(repo)
+          REPO_SPECS.push({
+            repo,
+            ref: item.default_branch || 'main',
+            priority: 6,
+            autoDiscovered: true,
+            pick: p => /(?:^|\/)(?:latest|Latest)\.js$/.test(p) || /^sources\/[^/]+\.js$/.test(p) || /^lx\/[^/]+\/[^/]+\.js$/.test(p),
+          })
+          console.log(`auto-discovered repo ${repo} stars=${item.stargazers_count} pushed=${String(item.pushed_at).slice(0, 10)}`)
+        }
+      } catch (err) {
+        console.warn(`repo discovery failed: ${err.message}`)
+      }
+    }
+  }
+
   for (const spec of REPO_SPECS) {
     let tree
     try {
@@ -348,6 +391,9 @@ const main = async() => {
       if (!/\.js$/i.test(item.path) || /(?:^|\/)(?:node_modules|vendor|dist|build|tests?|docs?)\//i.test(item.path) || /\.min\.js$/i.test(item.path)) continue
       if ((item.size || 0) < 800 || (item.size || 0) > MAX_SCRIPT_BYTES) continue
       files.set(item.path, { sha: item.sha, size: item.size || 0 })
+    }
+    if (spec.autoDiscovered && files.size > 12) {
+      for (const filePath of [...files.keys()].slice(12)) files.delete(filePath)
     }
     // manifest 指向的脚本即使不在 tree 结果中也补进来
     for (const [key, plugin] of manifestByKey) {
@@ -586,6 +632,12 @@ const main = async() => {
   }
   console.log(`selected sources: ${nextEntries.length} (core ${CORE_SPECS.length}, new ${newEntries.length})`)
   console.log(nextEntries.map(entry => `${entry.id} | ${entry.name} | ${entry.version} | ${entry.author}`).join('\n'))
+  const previousIds = new Set(prevEntries.keys())
+  const nextIds = new Set(nextEntries.map(entry => entry.id))
+  const removedIds = [...previousIds].filter(id => !nextIds.has(id))
+  const addedIds = [...nextIds].filter(id => !previousIds.has(id))
+  if (removedIds.length) console.log(`removed unavailable sources: ${removedIds.join(', ')}`)
+  if (addedIds.length) console.log(`added new sources: ${addedIds.join(', ')}`)
 
   const sourcesForCompare = nextEntries.map(({ updatedAt, revision, ...rest }) => ({ ...rest, revision: prevEntries.get(rest.id)?.revision }))
   const prevSourcesForCompare = (previous?.sources ?? []).map(({ updatedAt, ...rest }) => rest)
