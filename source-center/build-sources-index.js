@@ -377,12 +377,14 @@ const main = async() => {
     }
   }
 
+  const failedRepos = new Set()
   for (const spec of REPO_SPECS) {
     let tree
     try {
       tree = await githubJson(`https://api.github.com/repos/${spec.repo}/git/trees/${encodeURIComponent(spec.ref)}?recursive=1`)
     } catch (err) {
       console.warn(`TREE SKIP ${spec.repo}: ${err.message}`)
+      failedRepos.add(spec.repo)
       continue
     }
     const files = new Map()
@@ -406,6 +408,7 @@ const main = async() => {
     }
     console.log(`${spec.repo}: ${files.size} candidate files`)
     const repoCandidates = []
+    let repoHasFailure = false
     await runPool([...files.entries()], async([filePath, info]) => {
       const key = `${spec.repo}:${filePath}`
       const cached = oldCache[key]
@@ -429,6 +432,7 @@ const main = async() => {
         } catch (err) {
           console.log(`FETCH_SKIP ${key}: ${err.message}`)
           newCache[key] = { blobSha: info.sha || '', failed: true }
+          repoHasFailure = true
           return
         }
         newCache[key] = entry
@@ -459,6 +463,7 @@ const main = async() => {
         manifestAuthor: manifest?.author ? cleanText(manifest.author, 60) : '',
       })
     }, 4)
+    if (repoHasFailure) failedRepos.add(spec.repo)
     candidates.push(...repoCandidates)
   }
   console.log(`valid candidates: ${candidates.length}`)
@@ -622,6 +627,14 @@ const main = async() => {
     delete entry._logicalKey
     nextEntries.push(entry)
   }
+  // 某个仓库暂时无法访问时，保留该仓库上一次已通过校验的源，避免一次网络抖动导致目录大面积删源。
+  if (failedRepos.size) {
+    for (const prev of prevEntries.values()) {
+      const belongsToFailedRepo = [...failedRepos].some(repo => prev.homepage?.includes(`github.com/${repo}`) || prev.scriptUrl?.includes(`github.com/${repo}`))
+      if (!belongsToFailedRepo || nextEntries.some(entry => entry.id === prev.id)) continue
+      nextEntries.push({ ...prev })
+    }
+  }
   for (let i = 0; i < nextEntries.length; i++) {
     const id = nextEntries[i].id
     if (i < CORE_SPECS.length) delete nextEntries[i]._priority
@@ -638,6 +651,9 @@ const main = async() => {
   const addedIds = [...nextIds].filter(id => !previousIds.has(id))
   if (removedIds.length) console.log(`removed unavailable sources: ${removedIds.join(', ')}`)
   if (addedIds.length) console.log(`added new sources: ${addedIds.join(', ')}`)
+  if (previous && previous.sources.length >= 10 && nextEntries.length < previous.sources.length * 0.5) {
+    throw new Error(`Catalog shrank unexpectedly: ${previous.sources.length} -> ${nextEntries.length}; refusing to publish`)
+  }
 
   const sourcesForCompare = nextEntries.map(({ updatedAt, revision, ...rest }) => ({ ...rest, revision: prevEntries.get(rest.id)?.revision }))
   const prevSourcesForCompare = (previous?.sources ?? []).map(({ updatedAt, ...rest }) => rest)
