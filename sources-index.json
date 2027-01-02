@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": 1,
-  "catalogVersion": "2027.01.02-1",
-  "updatedAt": "2027-01-02T04:44:42.758Z",
+  "catalogRevision": 2,
+  "indexRevision": 2,
+  "expiresAt": "2027-03-01T23:59:59.000Z",
+  "catalogVersion": "2027.01.02-2",
+  "updatedAt": "2027-01-02T05:35:04.786Z",
   "sources": [
     {
       "id": "pdone-allinone",
@@ -125,5 +127,5 @@
       "updatedAt": "2027-01-02"
     }
   ],
-  "signature": "FMFWV/TFK9v9Guwij/2zpjsuYjk2sH/6y3doEkDV0hVR97VrohKXJUrdFlJPHjYadVriMKu78BvOfb+kuROKAw=="
+  "signature": "2S+Xxqur64OkNmflPhbgwyGZtqx8PU9G1B1b6uVUIWP4zMF2mH4Qg32AbnQkWX3uCBzRwSb8ej/gmjzAlauoCQ=="
 }
