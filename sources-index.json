@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "catalogRevision": 1,
+  "catalogVersion": "2027.01.02-1",
+  "updatedAt": "2027-01-02T04:44:42.758Z",
+  "sources": [
+    {
+      "id": "pdone-allinone",
+      "name": "仓库音源整合",
+      "author": "pdone",
+      "description": "pdone 仓库的整合音源，汇集多平台解析能力；适合作为日常主力源之一。",
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/allinone/latest.js",
+      "homepage": "https://github.com/pdone/lx-music-source",
+      "tags": [
+        "聚合",
+        "多平台"
+      ],
+      "platforms": [
+        "lx-music"
+      ],
+      "trust": "checksum",
+      "version": "v1.0.0",
+      "revision": 1,
+      "sha256": "6a967cc7cdccf99c3b9f398a9926ac8fe0a484664c2cbca45918a550a3aa56cc",
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "pdone-fish",
+      "name": "fish_music 多平台音源",
+      "author": "pdone",
+      "description": "社区常用的 fish_music 多平台音源，覆盖平台较全、维护活跃。",
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/fish/latest.js",
+      "homepage": "https://github.com/pdone/lx-music-source",
+      "tags": [
+        "多平台",
+        "社区常用"
+      ],
+      "platforms": [
+        "lx-music"
+      ],
+      "trust": "checksum",
+      "version": "1.10.1",
+      "revision": 1,
+      "sha256": "0324d943d4306937400567288608b03d892e7fad7d904fc83d86f86186d5b9af",
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "pdone-jiexiang",
+      "name": "杰翔聚合音源",
+      "author": "pdone",
+      "description": "杰翔聚合音源，支持多平台音乐解析，适合作为备用或补充来源。",
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js",
+      "homepage": "https://github.com/pdone/lx-music-source",
+      "tags": [
+        "聚合",
+        "多平台"
+      ],
+      "platforms": [
+        "lx-music"
+      ],
+      "trust": "checksum",
+      "version": "2.4.8",
+      "revision": 1,
+      "sha256": "088bb5d6daf0b416c01e90fe6ba011936f141ee90f11fe7aed0fd3c5b00ef563",
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "byd-aggregator",
+      "name": "聚合音源 · 自动切换",
+      "author": "pdone",
+      "description": "按优先级自动委托多个社区上游音源的聚合器；上游可用性会影响实际效果。",
+      "scriptUrl": "https://raw.githubusercontent.com/BeYourDreams/lx-music-source/main/aggregator/latest.js",
+      "homepage": "https://github.com/BeYourDreams/lx-music-source",
+      "tags": [
+        "聚合",
+        "自动切换"
+      ],
+      "platforms": [
+        "lx-music"
+      ],
+      "trust": "checksum",
+      "version": "v2.0.0",
+      "revision": 1,
+      "sha256": "d75edc110db389732730bfd370bcd1047c976049ae4a40bf77ee1662f6f66d19",
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "szyshr-allinone",
+      "name": "洋仔聚合音源",
+      "author": "szyshr199312",
+      "description": "洋仔聚合音源，整合多平台解析能力；作者仓库同时提供 sources.json 与精简版。",
+      "scriptUrl": "https://raw.githubusercontent.com/szyshr199312/lx-source/main/allinone/latest.js",
+      "homepage": "https://github.com/szyshr199312/lx-source",
+      "tags": [
+        "聚合",
+        "多平台"
+      ],
+      "platforms": [
+        "lx-music"
+      ],
+      "trust": "checksum",
+      "version": "1.0.5",
+      "revision": 1,
+      "sha256": "8df487d5903b63528613bcdacfe3a5e506f2005c5e49534d986d3417fdd22027",
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "xiaohuozei-merged",
+      "name": "洛雪合并聚合源",
+      "author": "xiaohuozei999",
+      "description": "把多个子音源合并为一个文件的聚合源，子源以原作者仓库更新为准。",
+      "scriptUrl": "https://raw.githubusercontent.com/xiaohuozei999/lx-music-source/main/source/lx-music-merged-v1.js",
+      "homepage": "https://github.com/xiaohuozei999/lx-music-source",
+      "tags": [
+        "合并",
+        "多平台"
+      ],
+      "platforms": [
+        "lx-music"
+      ],
+      "trust": "checksum",
+      "version": "1.0.0",
+      "revision": 1,
+      "sha256": "4b6d8ec3f478062c6165027f38ab9835d72b488b2aaee4e71d43cda591a0b5e9",
+      "updatedAt": "2027-01-02"
+    }
+  ],
+  "signature": "FMFWV/TFK9v9Guwij/2zpjsuYjk2sH/6y3doEkDV0hVR97VrohKXJUrdFlJPHjYadVriMKu78BvOfb+kuROKAw=="
+}
