@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:17:40.152Z",
+  "updatedAt": "2027-01-02T12:31:25.820Z",
   "files": {
     "BeYourDreams/lx-music-source:aggregator/latest.js": {
       "blobSha": "f0cb14cc9ac5aa579b3df579792c6e7a37974f99",
@@ -2086,31 +2086,11 @@
       "blobSha": "9533139cd3a2f80b3a6d997982b8b69ad3572613",
       "invalid": true
     },
-    "tzo132/zeemusic-sources:sources/src_01_f600412fe0.js": {
-      "blobSha": "18d4ccd04537137996e6f66640ca6668444c99de",
-      "size": 61762,
-      "sha256": "c630fa29c6f7f1b7edd6b7a17b0e122cae475161d1e055d5082a8a250197f1c2",
-      "meta": {
-        "name": "豆包定制[聚合音源]",
-        "version": "11.11 接口满编版",
-        "author": "豆包定制",
-        "description": "v11.11接口满编版：溯音酷我128k恢复(10-15实测Range 206可播)，kw 128k五路兜底(溯音酷我/星海后端/酷我官方/长青/念心)满编；探测歌曲池轮换(晴天/海阔天空/稻香)防单曲被风控误判；v11.10双音质分域探测/音质校验/音质优先保持",
-        "homepage": ""
-      }
+    "tzo132/zeemusic-sources:sources/src_01_4b451a5c8d.js": {
+      "blobSha": "023227ca08135bdf553761f4f09ea8caae173188",
+      "invalid": true
     },
-    "tzo132/zeemusic-sources:sources/src_02_b840cb7dde.js": {
-      "blobSha": "da1b7a19fe7f8339dc3148d5aec986c9606ec7a3",
-      "size": 570478,
-      "sha256": "cbe0b712611982361f0e7ff380c48ff06ca6f9e777f9293b615c0a0c19cbde73",
-      "meta": {
-        "name": "墨澜聚合音源",
-        "version": "2.5.1",
-        "author": "白姬9527(2449067834)",
-        "description": "全平台支持flac，qq/wy/kw/kg/mg支持母带，新增汽水音乐",
-        "homepage": "https://github.com/baiji6/molanyinyueyuan"
-      }
-    },
-    "tzo132/zeemusic-sources:sources/src_03_45d10645f1.js": {
+    "tzo132/zeemusic-sources:sources/src_02_45d10645f1.js": {
       "blobSha": "67f216aa7585e486dbc499a3c4edd2e135714d4e",
       "size": 91949,
       "sha256": "42c54cfcee9519e5057bb08b9d56855b977d343f29c6867b1421c516e4922004",
@@ -2122,7 +2102,43 @@
         "homepage": ""
       }
     },
-    "tzo132/zeemusic-sources:sources/src_04_6f254c802c.js": {
+    "tzo132/zeemusic-sources:sources/src_03_190d29b415.js": {
+      "blobSha": "233a89a347ce0289f1e8cc49d8efe0e7956af8c7",
+      "size": 24220,
+      "sha256": "aed5c0cf66239f76781a68c03958bb940ba0c73b896f52c1a1b80b5c27b3a8ba",
+      "meta": {
+        "name": "HYWmusic_公益版",
+        "version": "v1.3.2",
+        "author": "Ryn",
+        "description": "qq群：1094095648；965503129",
+        "homepage": "https://github.com/Macrohard0001/HYWmusic_source"
+      }
+    },
+    "tzo132/zeemusic-sources:sources/src_04_80d7bb737c.js": {
+      "blobSha": "698f571b8dc57bd066e8a59c3e02e6041fc1ee84",
+      "size": 436315,
+      "sha256": "2e519b936eb7c89902af88502a584018d682140b8529c0b7b90479e126f1c5be",
+      "meta": {
+        "name": "三音源融合",
+        "version": "9.9.9",
+        "author": "三源融合",
+        "description": "墨澜 v2.4.1 / HelloWorld 261114 / 星海 v3.2.23 融合；平台级路由、静默降级、不弹换源",
+        "homepage": "https://github.com/"
+      }
+    },
+    "tzo132/zeemusic-sources:sources/src_05_0692ccd1d2.js": {
+      "blobSha": "a7f9f9a7bc4ada7e9de153793d6587664a43a37c",
+      "size": 578575,
+      "sha256": "28d9983e10a5793c636464333c4648b0306ffa56da4ec8820f49121026099c62",
+      "meta": {
+        "name": "墨澜聚合音源",
+        "version": "2.5.2",
+        "author": "白姬9527(2449067834)",
+        "description": "全平台支持flac，qq/wy/kw/kg/mg支持母带，新增汽水音乐、波点音乐",
+        "homepage": "https://github.com/baiji6/molanyinyueyuan"
+      }
+    },
+    "tzo132/zeemusic-sources:sources/src_06_6f254c802c.js": {
       "blobSha": "33a16a345ce7a8880fc474613c0904b5780bf48e",
       "size": 76541,
       "sha256": "ec53e8e43c8a1c0161b10cfe56746b344559c795c709c58f9a986e4d9c772113",
@@ -2131,22 +2147,6 @@
         "version": "1.1.0",
         "author": "",
         "description": "全平台多源音源 · 星尘自研调度内核，多接口竞速、校验、缓存、打分",
-        "homepage": ""
-      }
-    },
-    "tzo132/zeemusic-sources:sources/src_05_4b451a5c8d.js": {
-      "blobSha": "023227ca08135bdf553761f4f09ea8caae173188",
-      "invalid": true
-    },
-    "tzo132/zeemusic-sources:sources/src_06_650f22588d.js": {
-      "blobSha": "44e6e81ff8e698639e714caf05a55d5cbb19f81c",
-      "size": 21421,
-      "sha256": "32ff5f7b44c1d7d038cb548cb6fac0349befb538bdae26fb658684115e823427",
-      "meta": {
-        "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
-        "version": "260925",
-        "author": "hello world",
-        "description": "每天都要开心哦,无论如何...",
         "homepage": ""
       }
     },
