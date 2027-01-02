@@ -338,9 +338,9 @@ const main = async() => {
     console.warn('manifest ryxiang failed:', err.message)
   }
 
-  // 每次构建都搜索 GitHub 上近期活跃的 LX Music 相关仓库，作为新音源候选；
-  // 只接受带 latest.js / sources/*.js 等明确音源布局且通过后续元信息与 LX 源特征校验的脚本。
-  if (process.env.SOURCE_AUTO_DISCOVER !== '0') {
+  // 自动收录默认关闭：新仓库必须先由维护者人工审核后加入 REPO_SPECS，避免新仓库复用同名高版本身份。
+  // 仅在显式设置 SOURCE_AUTO_DISCOVER=1 时启用调研模式，且不应在定时发布工作流中开启。
+  if (process.env.SOURCE_AUTO_DISCOVER === '1') {
     const knownRepos = new Set(REPO_SPECS.map(spec => spec.repo))
     const discovered = []
     const since = new Date(Date.now() - 180 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10)
@@ -475,6 +475,10 @@ const main = async() => {
     return value
   }
   const getHomepage = (meta, repo) => /^https?:\/\//i.test(meta.homepage || '') ? meta.homepage.trim() : `https://github.com/${repo}`
+  const getRepoFromEntry = (entry) => {
+    const match = `${entry?.scriptUrl || ''} ${entry?.homepage || ''}`.match(/(?:raw\.githubusercontent\.com|github\.com)\/([^/\s]+)\/([^/\s]+)/)
+    return match ? `${match[1]}/${match[2]}` : ''
+  }
   const compareCandidates = (a, b) => compareVersions(a.meta.version, b.meta.version) ||
     a.priority - b.priority ||
     Number(!/(?:^|\/)(?:latest|lx\.plugin|lumen)\.js$/i.test(a.path)) - Number(!/(?:^|\/)(?:latest|lx\.plugin|lumen)\.js$/i.test(b.path)) ||
@@ -599,14 +603,27 @@ const main = async() => {
   }
   const newEntries = []
   for (const [logicalKey, group] of groups) {
-    group.sort(compareCandidates)
-    const best = group[0]
-    const manifestCandidate = group.find(c => c.fromManifest)
+    const id = `src-${sha256(Buffer.from(logicalKey)).slice(0, 12)}`
+    const previous = prevEntries.get(id)
+    let pool = group
+    if (previous) {
+      // 已存在的逻辑身份绑定首次来源仓库：其他仓库即使同名且版本更高，也不能接管这个 ID。
+      const previousRepo = getRepoFromEntry(previous)
+      if (previousRepo) {
+        pool = group.filter(candidate => candidate.repo === previousRepo)
+        if (!pool.length) {
+          if (failedRepos.has(previousRepo)) nextEntries.push({ ...previous })
+          continue
+        }
+      }
+    }
+    pool.sort(compareCandidates)
+    const best = pool[0]
+    const manifestCandidate = pool.find(c => c.fromManifest)
     const description = (manifestCandidate?.manifestDescription && manifestCandidate.manifestDescription.length > cleanText(best.meta.description, 200).length)
       ? manifestCandidate.manifestDescription
       : cleanText(best.meta.description, 200)
     const author = cleanAuthor(best.manifestAuthor || best.meta.author, manifestCandidate?.manifestAuthor || best.repo.split('/')[0])
-    const id = `src-${sha256(Buffer.from(logicalKey)).slice(0, 12)}`
     if (nextEntries.some(entry => entry.id === id)) continue
     const text = `${best.meta.name} ${description} ${best.meta.author}`
     const tags = []
