@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": 8,
-  "indexRevision": 8,
+  "catalogRevision": 9,
+  "indexRevision": 9,
   "expiresAt": "2027-02-16T23:59:59.000Z",
-  "catalogVersion": "2027.01.02-8",
-  "updatedAt": "2027-01-02T12:31:32.552Z",
+  "catalogVersion": "2027.01.02-9",
+  "updatedAt": "2027-01-02T12:35:24.089Z",
   "sources": [
     {
       "id": "pdone-allinone",
@@ -852,7 +852,7 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%9B%9E%E9%81%BF%E8%81%9A%E5%90%88V0.0.1.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E5%9B%9E%E9%81%BF%E8%81%9A%E5%90%88V0.0.1.js",
       "sha256": "9c35f66bf39c6b66e6dc64d3df27535f329a5e146fe80921406f5db910f63e33",
       "homepage": "https://github.com/your-repo/HuiBiAggregate",
       "trust": "checksum",
@@ -865,16 +865,16 @@
     {
       "id": "src-74915b87b28d",
       "name": "安妮独家音源",
-      "author": "xzh767",
+      "author": "chrisaihub",
       "description": "公益api收集整理by电狗，QQ群912385038",
       "version": "v5",
       "revision": 1,
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90%20v5.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90%20v5.js",
       "sha256": "337376552140487185c66eb3d7ffc2fc162135ed6f5a4fe683ee37f1b1799d2a",
-      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "homepage": "https://github.com/chrisaihub/car-lx-music",
       "trust": "checksum",
       "tags": [
         "聚合",
@@ -892,9 +892,9 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90%20v7.01%20%E6%B4%9B%E9%9B%AA%E5%85%BC%E5%AE%B9%E7%89%88.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90%20v7.01%20%E6%B4%9B%E9%9B%AA%E5%85%BC%E5%AE%B9%E7%89%88.js",
       "sha256": "5618cfd2fadae256519e156c391223fc339fba6683b2c56ee34d64fb9b21f3a9",
-      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "homepage": "https://github.com/chrisaihub/car-lx-music",
       "trust": "checksum",
       "tags": [],
       "updatedAt": "2027-01-02"
@@ -902,16 +902,16 @@
     {
       "id": "src-42c8f300d80e",
       "name": "小熊猫",
-      "author": "xzh767",
+      "author": "chrisaihub",
       "description": "小熊猫音源，如果失效请在公众号【大学资源社】中反馈",
       "version": "v1.1.1",
       "revision": 1,
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%B0%8F%E7%86%8A%E7%8C%ABv1.1.1.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E5%B0%8F%E7%86%8A%E7%8C%ABv1.1.1.js",
       "sha256": "233f39d327ca9595ef7f9d48964f59ef5c11d7ce3f7ed01042c7ce497add9cb7",
-      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "homepage": "https://github.com/chrisaihub/car-lx-music",
       "trust": "checksum",
       "tags": [],
       "updatedAt": "2027-01-02"
@@ -926,7 +926,7 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%B1%BF%E6%BA%AA%E7%BB%88%E7%AB%A0%E4%BF%AE%E5%A4%8DV1.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E5%B1%BF%E6%BA%AA%E7%BB%88%E7%AB%A0%E4%BF%AE%E5%A4%8DV1.js",
       "sha256": "08f2fcd707ac0e03ac2d57a229535dd528a7dee5aa1909d03707a0cb01fa96e9",
       "homepage": "https://www.97abc.com/",
       "trust": "checksum",
@@ -938,16 +938,16 @@
     {
       "id": "src-2161ca0034d6",
       "name": "微信公众号：废材公社 内部源1",
-      "author": "xzh767",
+      "author": "chrisaihub",
       "description": "音源更新，关注微信公众号：废材公社",
       "version": "v1.1.2",
       "revision": 1,
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E5%BA%9F%E6%9D%90%E5%85%AC%E7%A4%BE%20%E5%86%85%E9%83%A8%E6%BA%90.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E5%BA%9F%E6%9D%90%E5%85%AC%E7%A4%BE%20%E5%86%85%E9%83%A8%E6%BA%90.js",
       "sha256": "176ea2309a6fd17bb38323e6508b2df02da48bfa63fe8779a5378bea0dd80d6d",
-      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "homepage": "https://github.com/chrisaihub/car-lx-music",
       "trust": "checksum",
       "tags": [
         "备用"
@@ -1001,9 +1001,9 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E6%A2%93%E6%BE%84%E5%85%AC%E7%9B%8A%E9%9F%B3%E6%BA%90%E4%BA%8C%E4%BB%A3v1.2.3.4.5.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E6%A2%93%E6%BE%84%E5%85%AC%E7%9B%8A%E9%9F%B3%E6%BA%90%E4%BA%8C%E4%BB%A3v1.2.3.4.5.js",
       "sha256": "80b7b7b1882d572221ade7e1acf4dd452207ee36e245aca6d31defec78ad3269",
-      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "homepage": "https://github.com/chrisaihub/car-lx-music",
       "trust": "checksum",
       "tags": [
         "备用"
@@ -1020,7 +1020,7 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E6%A4%B0%E5%AD%90%E9%9F%B3%E6%BA%90%20%E6%98%A5%C2%B7%E6%B8%85%E6%98%8E.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E6%A4%B0%E5%AD%90%E9%9F%B3%E6%BA%90%20%E6%98%A5%C2%B7%E6%B8%85%E6%98%8E.js",
       "sha256": "46353bdc145c0cef0832538e8d7d994aae287d91b186e9d5d06d1ea1da661a20",
       "homepage": "https://github.com/Miao-moe/Coconut-Music-Source",
       "trust": "checksum",
@@ -1040,9 +1040,9 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E7%84%A1%E5%90%8Dv0.0.3.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E7%84%A1%E5%90%8Dv0.0.3.js",
       "sha256": "e881c26f25357aba1f8607f27bec566538a886910a9daf21455975a63ae419b9",
-      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "homepage": "https://github.com/chrisaihub/car-lx-music",
       "trust": "checksum",
       "tags": [],
       "updatedAt": "2027-01-02"
@@ -1057,7 +1057,7 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E7%A8%B3%E5%AE%9A%E7%89%88%E9%9F%B3%E6%BA%90%20v1.0.3.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E7%A8%B3%E5%AE%9A%E7%89%88%E9%9F%B3%E6%BA%90%20v1.0.3.js",
       "sha256": "5e5f39c1a51b6c005104f382b22cd0a3e0af2ba30c7003e4fd03bfcf9f6a088a",
       "homepage": "https://lxmusic.toside.cn/mobile/custom-source",
       "trust": "checksum",
@@ -1096,9 +1096,9 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E8%81%9A%E5%90%88API%E6%8E%A5%E5%8F%A32.0.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E8%81%9A%E5%90%88API%E6%8E%A5%E5%8F%A32.0.js",
       "sha256": "8cd3f90d51011d2b82d9fbf8a7ffe2d087f334e6fb1ff27dfba07374db3f9acc",
-      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "homepage": "https://github.com/chrisaihub/car-lx-music",
       "trust": "checksum",
       "tags": [
         "聚合",
@@ -1116,9 +1116,9 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E8%81%9A%E5%90%88API%E6%8E%A5%E5%8F%A3(decrypt).js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E8%81%9A%E5%90%88API%E6%8E%A5%E5%8F%A3(decrypt).js",
       "sha256": "aa82f61e16fb32093f9bba94d3b77e91dbb5dccf6c3ed964fb6d6c92ccbcc7b1",
-      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "homepage": "https://github.com/chrisaihub/car-lx-music",
       "trust": "checksum",
       "tags": [
         "聚合",
@@ -1136,9 +1136,9 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E8%82%A5%E7%8C%AB%E4%B8%8D%E8%82%A5.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E8%82%A5%E7%8C%AB%E4%B8%8D%E8%82%A5.js",
       "sha256": "5755672cebf555f379238082fd3746f423d6fca0bffe3f747baa65c24e9ddb25",
-      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "homepage": "https://github.com/chrisaihub/car-lx-music",
       "trust": "checksum",
       "tags": [],
       "updatedAt": "2027-01-02"
@@ -1170,9 +1170,9 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E8%A5%BF%E7%93%9C%E8%81%9A%E5%90%88.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E8%A5%BF%E7%93%9C%E8%81%9A%E5%90%88.js",
       "sha256": "f9a084498536d3467b0ee5647b107f491ce1f60bf362ec34b9e8f625d263e84d",
-      "homepage": "https://github.com/xzh767/lxmusic-source-all",
+      "homepage": "https://github.com/chrisaihub/car-lx-music",
       "trust": "checksum",
       "tags": [
         "聚合"
@@ -1189,7 +1189,7 @@
       "platforms": [
         "lx-music"
       ],
-      "scriptUrl": "https://raw.githubusercontent.com/xzh767/lxmusic-source-all/main/%E8%A3%A4%E4%BD%ACSVIP%E9%9F%B3%E6%BA%90(%E4%BA%8C%E6%94%B9%E6%95%B4%E5%90%88%E7%89%88)%20v3.1.0.js",
+      "scriptUrl": "https://raw.githubusercontent.com/chrisaihub/car-lx-music/main/public/sources/%E8%A3%A4%E4%BD%ACSVIP%E9%9F%B3%E6%BA%90(%E4%BA%8C%E6%94%B9%E6%95%B4%E5%90%88%E7%89%88)%20v3.1.0.js",
       "sha256": "575c6a9cde2db14a7ebac8e4bf1b1c04516daa598bc7a6c247796e5afe7816f4",
       "homepage": "https://Jsnzkpg.github.io",
       "trust": "checksum",
@@ -1199,5 +1199,5 @@
       "updatedAt": "2027-01-02"
     }
   ],
-  "signature": "QKpxbHl+OTAnoU3x+FZqObKayAjzXRAU548TF+wrLcExQK6WzD1L6x5JR74VS1wSuxVSq47W0eb5UaAjv0MoDg=="
+  "signature": "EkMOy9skPKwbj96sdQTwkKWaXvahaPUwRz50fj91APOcnrvFdgBdbjVkeE4eQuwARL87O86S2qWxgbRw17LODA=="
 }
