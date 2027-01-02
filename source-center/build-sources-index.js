@@ -81,7 +81,7 @@ const CORE_SPECS = [
   },
   {
     id: 'pdone-jiexiang',
-    match: c => (c.repo === 'xzh767/lxmusic-source-all' && /杰翔/.test(c.path)) ||
+    match: c => (c.repo === 'xzh767/lxmusic-source-all' && /^杰翔聚合音源[0-9.]+\.js$/.test(c.path)) ||
       (c.repo === 'pdone/lx-music-source' && c.path === 'jiexiang/latest.js'),
     display: {
       name: '杰翔聚合音源',
@@ -320,8 +320,16 @@ const main = async() => {
   let identities = {}
   try {
     const storedIdentities = JSON.parse(fs.readFileSync(IDENTITIES_FILE, 'utf8'))
-    if (storedIdentities && typeof storedIdentities === 'object' && !Array.isArray(storedIdentities)) identities = storedIdentities
-  } catch {}
+    if (!storedIdentities || typeof storedIdentities !== 'object' || Array.isArray(storedIdentities)) throw new Error('invalid JSON root')
+    for (const [id, identity] of Object.entries(storedIdentities)) {
+      if (!identity || typeof identity.repo !== 'string' || !identity.repo || typeof identity.logicalKey !== 'string' || !identity.logicalKey) {
+        throw new Error(`invalid identity ${id}`)
+      }
+    }
+    identities = storedIdentities
+  } catch (err) {
+    if (err?.code !== 'ENOENT') throw new Error(`source-identities.json is invalid; refusing to sign catalog: ${err.message}`)
+  }
 
   // 读取 ryxiang 手工维护的清单，补齐 fish 等由官方站点分发的最新版信息
   try {
